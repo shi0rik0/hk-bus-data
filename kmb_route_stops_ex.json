@@ -36109,7 +36109,7 @@
         "service_type": "1",
         "seq": "16",
         "stop": "55A17CAE7B78F23D",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "214",
@@ -36270,6 +36270,14 @@
         "seq": "36",
         "stop": "19171A194D7507D5",
         "stop_name_tc": "高怡邨"
+    },
+    {
+        "route": "214",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "37",
+        "stop": "CC980FBC214BCCF9",
+        "stop_name_tc": "油塘巴士總站"
     },
     {
         "route": "214",
@@ -36453,7 +36461,7 @@
         "service_type": "1",
         "seq": "23",
         "stop": "E96D787FC34DB7EB",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "214",
@@ -36550,6 +36558,14 @@
         "seq": "35",
         "stop": "B6ECF261EB79418C",
         "stop_name_tc": "長沙灣長荔街"
+    },
+    {
+        "route": "214",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "36",
+        "stop": "7483C9963686E2F2",
+        "stop_name_tc": "甘泉街巴士總站"
     },
     {
         "route": "214",
@@ -62757,7 +62773,7 @@
         "service_type": "1",
         "seq": "16",
         "stop": "E96D787FC34DB7EB",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "269C",
@@ -62862,6 +62878,14 @@
         "seq": "29",
         "stop": "537F93CCE45CB56F",
         "stop_name_tc": "美湖居"
+    },
+    {
+        "route": "269C",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "30",
+        "stop": "DFC270E9F05B557E",
+        "stop_name_tc": "天水圍市中心"
     },
     {
         "route": "269C",
@@ -62981,7 +63005,7 @@
         "service_type": "1",
         "seq": "15",
         "stop": "55A17CAE7B78F23D",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "269C",
@@ -63090,6 +63114,14 @@
     {
         "route": "269C",
         "bound": "O",
+        "service_type": "1",
+        "seq": "29",
+        "stop": "6F58AF0D366EB8CA",
+        "stop_name_tc": "觀塘碼頭"
+    },
+    {
+        "route": "269C",
+        "bound": "O",
         "service_type": "5",
         "seq": "1",
         "stop": "A131EEC027755D72",
@@ -63165,7 +63197,7 @@
         "service_type": "5",
         "seq": "10",
         "stop": "55A17CAE7B78F23D",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "269C",
@@ -63270,6 +63302,14 @@
         "seq": "23",
         "stop": "71E3EB7E709522C7",
         "stop_name_tc": "觀塘開源道"
+    },
+    {
+        "route": "269C",
+        "bound": "O",
+        "service_type": "5",
+        "seq": "24",
+        "stop": "6F58AF0D366EB8CA",
+        "stop_name_tc": "觀塘碼頭"
     },
     {
         "route": "269D",
@@ -90245,7 +90285,7 @@
         "service_type": "1",
         "seq": "12",
         "stop": "55A17CAE7B78F23D",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "290A",
@@ -90478,6 +90518,14 @@
         "seq": "41",
         "stop": "EC9467FAB4EC7203",
         "stop_name_tc": "彩明苑彩富閣"
+    },
+    {
+        "route": "290A",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "42",
+        "stop": "21AD38E162AE7E57",
+        "stop_name_tc": "彩明總站"
     },
     {
         "route": "290A",
@@ -90717,7 +90765,7 @@
         "service_type": "1",
         "seq": "30",
         "stop": "E96D787FC34DB7EB",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "290A",
@@ -90790,6 +90838,14 @@
         "seq": "39",
         "stop": "92A8281D80524F78",
         "stop_name_tc": "荃灣大河道"
+    },
+    {
+        "route": "290A",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "40",
+        "stop": "716D84D1B7EA256E",
+        "stop_name_tc": "荃灣西站巴士總站(落客站)"
     },
     {
         "route": "290A",
@@ -148285,7 +148341,7 @@
         "service_type": "1",
         "seq": "14",
         "stop": "E96D787FC34DB7EB",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "61X",
@@ -148350,6 +148406,14 @@
         "seq": "22",
         "stop": "BC8F3F54B096B69F",
         "stop_name_tc": "屯門大會堂"
+    },
+    {
+        "route": "61X",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "23",
+        "stop": "F401D97F031FEEED",
+        "stop_name_tc": "屯門市中心總站"
     },
     {
         "route": "61X",
@@ -148421,7 +148485,7 @@
         "service_type": "1",
         "seq": "9",
         "stop": "55A17CAE7B78F23D",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "61X",
@@ -148534,6 +148598,14 @@
         "seq": "23",
         "stop": "C3427DE8E291FFA6",
         "stop_name_tc": "九龍城碼頭巴士總站(落客站)"
+    },
+    {
+        "route": "61X",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "24",
+        "stop": "D6BE89205CDC6645",
+        "stop_name_tc": "九龍城碼頭巴士總站"
     },
     {
         "route": "621",
@@ -197941,7 +198013,7 @@
         "service_type": "1",
         "seq": "17",
         "stop": "55A17CAE7B78F23D",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "87B",
@@ -198022,6 +198094,14 @@
         "seq": "27",
         "stop": "B818259F753A3BE2",
         "stop_name_tc": "秦石邨石瑩樓"
+    },
+    {
+        "route": "87B",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "28",
+        "stop": "E43D7EE404F2F7AC",
+        "stop_name_tc": "新田圍巴士總站"
     },
     {
         "route": "87B",
@@ -198149,7 +198229,7 @@
         "service_type": "1",
         "seq": "16",
         "stop": "E96D787FC34DB7EB",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "87B",
@@ -198270,6 +198350,14 @@
         "seq": "31",
         "stop": "7FC13D26792F63F9",
         "stop_name_tc": "浪澄灣"
+    },
+    {
+        "route": "87B",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "32",
+        "stop": "33A62380EFEDAA3A",
+        "stop_name_tc": "維港灣巴士總站"
     },
     {
         "route": "87C",
@@ -257541,7 +257629,7 @@
         "service_type": "1",
         "seq": "23",
         "stop": "E96D787FC34DB7EB",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "N214",
@@ -257638,6 +257726,14 @@
         "seq": "35",
         "stop": "B6ECF261EB79418C",
         "stop_name_tc": "長沙灣長荔街"
+    },
+    {
+        "route": "N214",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "36",
+        "stop": "3856383C8A22904A",
+        "stop_name_tc": "美孚巴士總站"
     },
     {
         "route": "N216",
@@ -263365,7 +263461,7 @@
         "service_type": "1",
         "seq": "41",
         "stop": "E96D787FC34DB7EB",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "N290",
@@ -263438,6 +263534,14 @@
         "seq": "50",
         "stop": "92A8281D80524F78",
         "stop_name_tc": "荃灣大河道"
+    },
+    {
+        "route": "N290",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "51",
+        "stop": "716D84D1B7EA256E",
+        "stop_name_tc": "荃灣西站巴士總站(落客站)"
     },
     {
         "route": "N290",
@@ -263533,7 +263637,7 @@
         "service_type": "1",
         "seq": "12",
         "stop": "55A17CAE7B78F23D",
-        "stop_name_tc": null
+        "stop_name_tc": "龍庭里"
     },
     {
         "route": "N290",
@@ -263846,6 +263950,14 @@
         "seq": "51",
         "stop": "471442D7E30D26EB",
         "stop_name_tc": "日出康城首都"
+    },
+    {
+        "route": "N290",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "52",
+        "stop": "E51AC47DDDA21250",
+        "stop_name_tc": "康城站"
     },
     {
         "route": "N293",

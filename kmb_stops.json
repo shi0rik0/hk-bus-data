@@ -18320,6 +18320,14 @@
         "long": "114.156659"
     },
     {
+        "stop": "55A17CAE7B78F23D",
+        "name_en": "LUNG TING LANE",
+        "name_tc": "龍庭里",
+        "name_sc": "龙庭里",
+        "lat": "22.344574",
+        "long": "114.178677"
+    },
+    {
         "stop": "55AE88BFD351F56D",
         "name_en": "WO LOK ESTATE",
         "name_tc": "和樂邨",
@@ -48934,6 +48942,14 @@
         "name_sc": "联和墟总站",
         "lat": "22.500346",
         "long": "114.143625"
+    },
+    {
+        "stop": "E96D787FC34DB7EB",
+        "name_en": "LUNG TING LANE",
+        "name_tc": "龍庭里",
+        "name_sc": "龙庭里",
+        "lat": "22.343948",
+        "long": "114.179609"
     },
     {
         "stop": "E97F002DCFA395B1",
