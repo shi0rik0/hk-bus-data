@@ -36668,6 +36668,14 @@
         "bound": "O",
         "service_type": "2",
         "seq": "13",
+        "stop": "E96D787FC34DB7EB",
+        "stop_name_tc": "龍庭里"
+    },
+    {
+        "route": "214",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "14",
         "stop": "29A62A8FE112766B",
         "stop_name_tc": "豐力樓"
     },
@@ -36675,7 +36683,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "14",
+        "seq": "15",
         "stop": "9751EE79B103C9B8",
         "stop_name_tc": "畢架山花園"
     },
@@ -36683,7 +36691,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "15",
+        "seq": "16",
         "stop": "B123EFA9F9DDD6AB",
         "stop_name_tc": "澤安邨"
     },
@@ -36691,7 +36699,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "16",
+        "seq": "17",
         "stop": "E275C17540BCEF37",
         "stop_name_tc": "石硤尾消防局"
     },
@@ -36699,7 +36707,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "17",
+        "seq": "18",
         "stop": "6D1087ACF14C15A9",
         "stop_name_tc": "白田邨瑞田樓"
     },
@@ -36707,7 +36715,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "18",
+        "seq": "19",
         "stop": "46ABE64DB9C82DDF",
         "stop_name_tc": "黃棣珊紀念中學"
     },
@@ -36715,7 +36723,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "19",
+        "seq": "20",
         "stop": "9F914539576C53A5",
         "stop_name_tc": "石硤尾商場"
     },
@@ -36723,7 +36731,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "20",
+        "seq": "21",
         "stop": "9215DDE04780BDC3",
         "stop_name_tc": "深水埗郵政局"
     },
@@ -36731,7 +36739,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "21",
+        "seq": "22",
         "stop": "C6E9CA12DCD8F695",
         "stop_name_tc": "怡靖苑"
     },
@@ -36739,7 +36747,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "22",
+        "seq": "23",
         "stop": "04FC6E130D4953F4",
         "stop_name_tc": "長沙灣遊樂場"
     },
@@ -36747,7 +36755,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "23",
+        "seq": "24",
         "stop": "0CE37125BC509E5D",
         "stop_name_tc": "長沙灣徑"
     },
@@ -36755,7 +36763,7 @@
         "route": "214",
         "bound": "O",
         "service_type": "2",
-        "seq": "24",
+        "seq": "25",
         "stop": "B6ECF261EB79418C",
         "stop_name_tc": "長沙灣長荔街"
     },
@@ -90972,6 +90980,14 @@
         "bound": "O",
         "service_type": "2",
         "seq": "16",
+        "stop": "E96D787FC34DB7EB",
+        "stop_name_tc": "龍庭里"
+    },
+    {
+        "route": "290A",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "17",
         "stop": "29A62A8FE112766B",
         "stop_name_tc": "豐力樓"
     },
@@ -90979,7 +90995,7 @@
         "route": "290A",
         "bound": "O",
         "service_type": "2",
-        "seq": "17",
+        "seq": "18",
         "stop": "9751EE79B103C9B8",
         "stop_name_tc": "畢架山花園"
     },
@@ -90987,7 +91003,7 @@
         "route": "290A",
         "bound": "O",
         "service_type": "2",
-        "seq": "18",
+        "seq": "19",
         "stop": "246ECB0F3B94855D",
         "stop_name_tc": "葵涌道荔景邨"
     },
@@ -90995,7 +91011,7 @@
         "route": "290A",
         "bound": "O",
         "service_type": "2",
-        "seq": "19",
+        "seq": "20",
         "stop": "D17DA49D5EFC6DD4",
         "stop_name_tc": "葵芳廣場"
     },
@@ -91003,7 +91019,7 @@
         "route": "290A",
         "bound": "O",
         "service_type": "2",
-        "seq": "20",
+        "seq": "21",
         "stop": "ABA04608DBB7C351",
         "stop_name_tc": "光輝圍"
     },
@@ -91011,7 +91027,7 @@
         "route": "290A",
         "bound": "O",
         "service_type": "2",
-        "seq": "21",
+        "seq": "22",
         "stop": "40A8EA2850B0979B",
         "stop_name_tc": "葵涌健全街"
     },
@@ -91019,7 +91035,7 @@
         "route": "290A",
         "bound": "O",
         "service_type": "2",
-        "seq": "22",
+        "seq": "23",
         "stop": "B943DBEE65B0B18F",
         "stop_name_tc": "大窩口轉車站-大窩口站"
     },
@@ -91027,7 +91043,7 @@
         "route": "290A",
         "bound": "O",
         "service_type": "2",
-        "seq": "23",
+        "seq": "24",
         "stop": "5AF593F7A11180E2",
         "stop_name_tc": "荃灣眾安街"
     },
@@ -91035,7 +91051,7 @@
         "route": "290A",
         "bound": "O",
         "service_type": "2",
-        "seq": "24",
+        "seq": "25",
         "stop": "92A8281D80524F78",
         "stop_name_tc": "荃灣大河道"
     },
@@ -91043,7 +91059,7 @@
         "route": "290A",
         "bound": "O",
         "service_type": "2",
-        "seq": "25",
+        "seq": "26",
         "stop": "716D84D1B7EA256E",
         "stop_name_tc": "荃灣西站巴士總站(落客站)"
     },
