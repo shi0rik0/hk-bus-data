@@ -75065,7 +75065,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "13",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "286C",
@@ -76430,7 +76430,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "16",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "287D",
@@ -99159,7 +99159,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "18",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "38B",
@@ -104080,7 +104080,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "16",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "40X",
@@ -172169,7 +172169,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "24",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "86C",
@@ -172491,7 +172491,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "4",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "86K",
@@ -172715,7 +172715,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "4",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "86S",
@@ -174052,7 +174052,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "22",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "87D",
@@ -175368,7 +175368,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "2",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "87R",
@@ -210088,7 +210088,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "5",
-        "stop": "727AA8B21AB74300"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "A41P",
@@ -210256,7 +210256,7 @@
         "bound": "I",
         "service_type": "2",
         "seq": "7",
-        "stop": "727AA8B21AB74300"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "A41P",
@@ -210424,7 +210424,7 @@
         "bound": "I",
         "service_type": "3",
         "seq": "7",
-        "stop": "727AA8B21AB74300"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "A41P",
@@ -230437,7 +230437,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "13",
-        "stop": "91481C9100917BA7"
+        "stop": "145AA374D8CB7123"
     },
     {
         "route": "N287",

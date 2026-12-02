@@ -85788,7 +85788,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "13",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -87348,7 +87348,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "16",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -113324,7 +113324,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "18",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -118948,7 +118948,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "16",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -196764,7 +196764,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "24",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -197132,7 +197132,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "4",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -197388,7 +197388,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "4",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -198916,7 +198916,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "22",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -200420,7 +200420,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "2",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -240100,7 +240100,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "5",
-        "stop": "727AA8B21AB74300",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -240292,7 +240292,7 @@
         "bound": "I",
         "service_type": "2",
         "seq": "7",
-        "stop": "727AA8B21AB74300",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -240484,7 +240484,7 @@
         "bound": "I",
         "service_type": "3",
         "seq": "7",
-        "stop": "727AA8B21AB74300",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
@@ -263356,7 +263356,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "13",
-        "stop": "91481C9100917BA7",
+        "stop": "145AA374D8CB7123",
         "stop_name_tc": "沙田第一城"
     },
     {
