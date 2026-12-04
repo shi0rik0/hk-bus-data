@@ -1019,6 +1019,16 @@
     },
     {
         "co": "CTB",
+        "route": "50K",
+        "orig_tc": "屯門站",
+        "orig_en": "Tuen Mun Station",
+        "dest_tc": "青山醫院",
+        "dest_en": "Castle Peak Hospital",
+        "orig_sc": "屯门站",
+        "dest_sc": "青山医院"
+    },
+    {
+        "co": "CTB",
         "route": "50M",
         "orig_tc": "菁田邨",
         "orig_en": "Ching Tin Estate",
