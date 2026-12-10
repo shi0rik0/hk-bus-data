@@ -6344,6 +6344,14 @@
         "long": "114.185584"
     },
     {
+        "stop": "1E5B31D284632D4B",
+        "name_en": "Victoria Park",
+        "name_tc": "維多利亞公園",
+        "name_sc": "维多利亚公园",
+        "lat": "22.280452",
+        "long": "114.186862"
+    },
+    {
         "stop": "1E5EADCD9F424F07",
         "name_en": "TSIM SHA TSUI EAST (MODY ROAD)",
         "name_tc": "尖沙咀東（麼地道）",
@@ -7486,6 +7494,14 @@
         "name_sc": "北围",
         "lat": "22.359761",
         "long": "114.252464"
+    },
+    {
+        "stop": "23EC94A5FAA1E5A3",
+        "name_en": "CENTRAL HARBOURFRONT",
+        "name_tc": "中環海濱",
+        "name_sc": "中环海滨",
+        "lat": "22.286032",
+        "long": "114.161172"
     },
     {
         "stop": "23F3D6C7BDAD87EB",
@@ -21240,6 +21256,14 @@
         "long": "114.136687"
     },
     {
+        "stop": "637D60221581EE14",
+        "name_en": "Tai Wai Station (Tsuen Nam Road)",
+        "name_tc": "大圍站(村南道)",
+        "name_sc": "大围站(村南道)",
+        "lat": "22.374122",
+        "long": "114.179446"
+    },
+    {
         "stop": "6386333EDAC64C96",
         "name_en": "YEUNG UK TSUEN",
         "name_tc": "楊屋村",
@@ -21742,6 +21766,14 @@
         "name_sc": "沐泰街",
         "lat": "22.325289",
         "long": "114.200529"
+    },
+    {
+        "stop": "658F28C339443C17",
+        "name_en": "Olympic (Hoi Wang Road)",
+        "name_tc": "奧運(海泓道)",
+        "name_sc": "奥运(海泓道)",
+        "lat": "22.314364",
+        "long": "114.164318"
     },
     {
         "stop": "659365A8AB2B98E9",
@@ -25152,6 +25184,14 @@
         "long": "114.128803"
     },
     {
+        "stop": "75FFC628A4FF6594",
+        "name_en": "MOKO",
+        "name_tc": "旺角MOKO",
+        "name_sc": "旺角MOKO",
+        "lat": "22.324613",
+        "long": "114.172570"
+    },
+    {
         "stop": "7605CC9BA97A5F61",
         "name_en": "CHEUNG SHA WAN (SO UK ESTATE) BUS TERMINUS",
         "name_tc": "長沙灣(蘇屋邨)巴士總站",
@@ -27230,6 +27270,14 @@
         "name_sc": "石岗",
         "lat": "22.430287",
         "long": "114.105547"
+    },
+    {
+        "stop": "8125708E7EC47977",
+        "name_en": "The Peninsula",
+        "name_tc": "半島酒店",
+        "name_sc": "半岛酒店",
+        "lat": "22.294988",
+        "long": "114.171243"
     },
     {
         "stop": "81293E4174C24FD5",
@@ -31408,6 +31456,14 @@
         "long": "114.186880"
     },
     {
+        "stop": "95A40BF00DBAB2B8",
+        "name_en": "Avenue of Stars",
+        "name_tc": "星光大道",
+        "name_sc": "星光大道",
+        "lat": "22.296511",
+        "long": "114.177189"
+    },
+    {
         "stop": "95A8334E0385A5E7",
         "name_en": "KWAI FONG ESTATE",
         "name_tc": "葵芳邨",
@@ -34968,6 +35024,14 @@
         "long": "114.328536"
     },
     {
+        "stop": "A65DB62CC52715BE",
+        "name_en": "HUNG HOM STATION",
+        "name_tc": "紅磡站",
+        "name_sc": "红磡站",
+        "lat": "22.302083",
+        "long": "114.182547"
+    },
+    {
         "stop": "A66159E033DDEA04",
         "name_en": "TAI WAI BBI - TAI WAI STATION",
         "name_tc": "大圍轉車站 - 大圍站",
@@ -35337,7 +35401,7 @@
     },
     {
         "stop": "A7C1A969F48B62C0",
-        "name_en": "NORTH DISTRICT SPORT GROUND",
+        "name_en": "NORTH DISTRICT SPORTS GROUND",
         "name_tc": "北區運動場",
         "name_sc": "北区运动场",
         "lat": "22.504860",
@@ -46670,6 +46734,14 @@
         "name_sc": "香岛中学",
         "lat": "22.335079",
         "long": "114.174342"
+    },
+    {
+        "stop": "DE8AB4B54CD3D4F2",
+        "name_en": "LOHAS PARK STATION",
+        "name_tc": "康城站",
+        "name_sc": "康城站",
+        "lat": "22.296803",
+        "long": "114.269336"
     },
     {
         "stop": "DE925628D8747F6D",

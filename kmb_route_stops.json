@@ -244041,6 +244041,321 @@
         "stop": "E4415E645A9914EF"
     },
     {
+        "route": "PN1",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "232DC1B2BE92C86F"
+    },
+    {
+        "route": "PN1",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "23EC94A5FAA1E5A3"
+    },
+    {
+        "route": "PN1",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "6DED9BB3FAD04626"
+    },
+    {
+        "route": "PN1",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "1E5B31D284632D4B"
+    },
+    {
+        "route": "PN1",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "658F28C339443C17"
+    },
+    {
+        "route": "PN1",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "A02CB1283981A937"
+    },
+    {
+        "route": "PN1",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "A02CB1283981A937"
+    },
+    {
+        "route": "PN1",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "658F28C339443C17"
+    },
+    {
+        "route": "PN1",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "1E5B31D284632D4B"
+    },
+    {
+        "route": "PN1",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "6DED9BB3FAD04626"
+    },
+    {
+        "route": "PN1",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "23EC94A5FAA1E5A3"
+    },
+    {
+        "route": "PN1",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "232DC1B2BE92C86F"
+    },
+    {
+        "route": "PN2",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "F050648C108571ED"
+    },
+    {
+        "route": "PN2",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "8125708E7EC47977"
+    },
+    {
+        "route": "PN2",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "95A40BF00DBAB2B8"
+    },
+    {
+        "route": "PN2",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "A65DB62CC52715BE"
+    },
+    {
+        "route": "PN2",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "75FFC628A4FF6594"
+    },
+    {
+        "route": "PN2",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "75FFC628A4FF6594"
+    },
+    {
+        "route": "PN2",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "A65DB62CC52715BE"
+    },
+    {
+        "route": "PN2",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "95A40BF00DBAB2B8"
+    },
+    {
+        "route": "PN2",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "8125708E7EC47977"
+    },
+    {
+        "route": "PN2",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "F050648C108571ED"
+    },
+    {
+        "route": "PN3",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "232DC1B2BE92C86F"
+    },
+    {
+        "route": "PN3",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "23EC94A5FAA1E5A3"
+    },
+    {
+        "route": "PN3",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "6DED9BB3FAD04626"
+    },
+    {
+        "route": "PN3",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "1E5B31D284632D4B"
+    },
+    {
+        "route": "PN3",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "DE8AB4B54CD3D4F2"
+    },
+    {
+        "route": "PN3",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "06CC6423AA236B72"
+    },
+    {
+        "route": "PN3",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "06CC6423AA236B72"
+    },
+    {
+        "route": "PN3",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "DE8AB4B54CD3D4F2"
+    },
+    {
+        "route": "PN3",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "90C2A33012A6F44E"
+    },
+    {
+        "route": "PN3",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "1E5B31D284632D4B"
+    },
+    {
+        "route": "PN3",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "6DED9BB3FAD04626"
+    },
+    {
+        "route": "PN3",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "23EC94A5FAA1E5A3"
+    },
+    {
+        "route": "PN3",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "232DC1B2BE92C86F"
+    },
+    {
+        "route": "PN4",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "F050648C108571ED"
+    },
+    {
+        "route": "PN4",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "8125708E7EC47977"
+    },
+    {
+        "route": "PN4",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "95A40BF00DBAB2B8"
+    },
+    {
+        "route": "PN4",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "637D60221581EE14"
+    },
+    {
+        "route": "PN4",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "AE77FAE78AB50667"
+    },
+    {
+        "route": "PN4",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "AE77FAE78AB50667"
+    },
+    {
+        "route": "PN4",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "637D60221581EE14"
+    },
+    {
+        "route": "PN4",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "95A40BF00DBAB2B8"
+    },
+    {
+        "route": "PN4",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "8125708E7EC47977"
+    },
+    {
+        "route": "PN4",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "F050648C108571ED"
+    },
+    {
         "route": "R33",
         "bound": "I",
         "service_type": "1",
