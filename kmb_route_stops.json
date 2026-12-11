@@ -19863,7 +19863,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "20",
-        "stop": "3BA9C90738A8600D"
+        "stop": "82D2349255791B90"
     },
     {
         "route": "14D",
@@ -20003,7 +20003,7 @@
         "bound": "O",
         "service_type": "2",
         "seq": "18",
-        "stop": "3BA9C90738A8600D"
+        "stop": "82D2349255791B90"
     },
     {
         "route": "14D",
@@ -26702,7 +26702,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "4",
-        "stop": "A9069A17B1474D76"
+        "stop": "50C82DFB0AC97FC8"
     },
     {
         "route": "182",
@@ -27115,7 +27115,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "4",
-        "stop": "A9069A17B1474D76"
+        "stop": "50C82DFB0AC97FC8"
     },
     {
         "route": "182X",
@@ -27367,7 +27367,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "8",
-        "stop": "3BA9C90738A8600D"
+        "stop": "82D2349255791B90"
     },
     {
         "route": "19",
@@ -30006,7 +30006,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "5",
-        "stop": "3BA9C90738A8600D"
+        "stop": "82D2349255791B90"
     },
     {
         "route": "213A",
@@ -57803,7 +57803,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "23",
-        "stop": "3BA9C90738A8600D"
+        "stop": "82D2349255791B90"
     },
     {
         "route": "26M",
@@ -81274,7 +81274,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "10",
-        "stop": "3BA9C90738A8600D"
+        "stop": "82D2349255791B90"
     },
     {
         "route": "291P",
@@ -88547,7 +88547,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "4",
-        "stop": "A9069A17B1474D76"
+        "stop": "C0B0B597A9C896F7"
     },
     {
         "route": "307",
@@ -122882,7 +122882,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "4",
-        "stop": "50C82DFB0AC97FC8"
+        "stop": "A9069A17B1474D76"
     },
     {
         "route": "601P",
@@ -131478,7 +131478,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "4",
-        "stop": "50C82DFB0AC97FC8"
+        "stop": "A9069A17B1474D76"
     },
     {
         "route": "641",
@@ -138653,7 +138653,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "4",
-        "stop": "A9069A17B1474D76"
+        "stop": "C0B0B597A9C896F7"
     },
     {
         "route": "681P",
@@ -185084,7 +185084,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "10",
-        "stop": "3BA9C90738A8600D"
+        "stop": "82D2349255791B90"
     },
     {
         "route": "91P",
@@ -196557,7 +196557,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "47",
-        "stop": "3BA9C90738A8600D"
+        "stop": "82D2349255791B90"
     },
     {
         "route": "96R",
@@ -224641,7 +224641,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "5",
-        "stop": "A9069A17B1474D76"
+        "stop": "50C82DFB0AC97FC8"
     },
     {
         "route": "N182",
@@ -232299,7 +232299,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "5",
-        "stop": "A9069A17B1474D76"
+        "stop": "C0B0B597A9C896F7"
     },
     {
         "route": "N307",
@@ -237178,7 +237178,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "5",
-        "stop": "C0B0B597A9C896F7"
+        "stop": "A9069A17B1474D76"
     },
     {
         "route": "N691",
