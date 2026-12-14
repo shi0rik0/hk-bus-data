@@ -61948,7 +61948,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "14",
-        "stop": "447C1D79A10C83E2",
+        "stop": "D127A33746CCDB16",
         "stop_name_tc": "大欖隧道轉車站"
     },
     {
@@ -62076,7 +62076,7 @@
         "bound": "O",
         "service_type": "3",
         "seq": "9",
-        "stop": "447C1D79A10C83E2",
+        "stop": "D127A33746CCDB16",
         "stop_name_tc": "大欖隧道轉車站"
     },
     {
@@ -65820,7 +65820,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "12",
-        "stop": "447C1D79A10C83E2",
+        "stop": "D127A33746CCDB16",
         "stop_name_tc": "大欖隧道轉車站"
     },
     {
@@ -245044,94 +245044,6 @@
         "bound": "O",
         "service_type": "3",
         "seq": "7",
-        "stop": "C9A6689E84F83D1A",
-        "stop_name_tc": "皇崗口岸"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "1",
-        "stop": "D834EE67780F47CD",
-        "stop_name_tc": "天富總站"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "2",
-        "stop": "95BF1D17F9384903",
-        "stop_name_tc": "天恩邨"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "3",
-        "stop": "8B1F380BC39C296A",
-        "stop_name_tc": "天澤邨"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "4",
-        "stop": "86994D888EA44362",
-        "stop_name_tc": "香港濕地公園"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "5",
-        "stop": "53009E652261F274",
-        "stop_name_tc": "慧景軒"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "6",
-        "stop": "C5C4CC54C2C0A086",
-        "stop_name_tc": "香港青年協會李兆基書院"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "7",
-        "stop": "195C77D59929A348",
-        "stop_name_tc": "美湖居"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "8",
-        "stop": "A17734ECA4DFAC93",
-        "stop_name_tc": "景湖居"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "9",
-        "stop": "E01BA1321937DA5A",
-        "stop_name_tc": "天慈邨"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "10",
-        "stop": "90EB316DB1182D86",
-        "stop_name_tc": "新田運輸交匯處"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "11",
         "stop": "C9A6689E84F83D1A",
         "stop_name_tc": "皇崗口岸"
     },

@@ -54205,7 +54205,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "14",
-        "stop": "447C1D79A10C83E2"
+        "stop": "D127A33746CCDB16"
     },
     {
         "route": "268X",
@@ -54317,7 +54317,7 @@
         "bound": "O",
         "service_type": "3",
         "seq": "9",
-        "stop": "447C1D79A10C83E2"
+        "stop": "D127A33746CCDB16"
     },
     {
         "route": "268X",
@@ -57593,7 +57593,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "12",
-        "stop": "447C1D79A10C83E2"
+        "stop": "D127A33746CCDB16"
     },
     {
         "route": "269X",
@@ -214414,83 +214414,6 @@
         "bound": "O",
         "service_type": "3",
         "seq": "7",
-        "stop": "C9A6689E84F83D1A"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "1",
-        "stop": "D834EE67780F47CD"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "2",
-        "stop": "95BF1D17F9384903"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "3",
-        "stop": "8B1F380BC39C296A"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "4",
-        "stop": "86994D888EA44362"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "5",
-        "stop": "53009E652261F274"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "6",
-        "stop": "C5C4CC54C2C0A086"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "7",
-        "stop": "195C77D59929A348"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "8",
-        "stop": "A17734ECA4DFAC93"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "9",
-        "stop": "E01BA1321937DA5A"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "10",
-        "stop": "90EB316DB1182D86"
-    },
-    {
-        "route": "B11",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "11",
         "stop": "C9A6689E84F83D1A"
     },
     {
