@@ -975,7 +975,9 @@
         "orig_tc": "堅尼地城",
         "orig_en": "Kennedy Town",
         "dest_tc": "黃竹坑",
-        "dest_en": "Wong Chuk Hang"
+        "dest_en": "Wong Chuk Hang",
+        "orig_sc": "坚尼地城",
+        "dest_sc": "黄竹坑"
     },
     {
         "co": "CTB",
@@ -1016,16 +1018,6 @@
         "dest_en": "Tsim Sha Tsui (Kowloon Station)",
         "orig_sc": "屯门 (菁田及和田)",
         "dest_sc": "尖沙咀 (九龙站)"
-    },
-    {
-        "co": "CTB",
-        "route": "50K",
-        "orig_tc": "屯門站",
-        "orig_en": "Tuen Mun Station",
-        "dest_tc": "青山醫院",
-        "dest_en": "Castle Peak Hospital",
-        "orig_sc": "屯门站",
-        "dest_sc": "青山医院"
     },
     {
         "co": "CTB",
