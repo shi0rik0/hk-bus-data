@@ -7016,6 +7016,14 @@
         "long": "114.225638"
     },
     {
+        "stop": "21BA3F2CC8238903",
+        "name_en": "TIN CHAK ESTATE",
+        "name_tc": "天澤邨",
+        "name_sc": "天泽邨",
+        "lat": "22.468013",
+        "long": "113.999082"
+    },
+    {
         "stop": "21BC36A2065CB667",
         "name_en": "ONE REGENT PLACE",
         "name_tc": "尚豪庭",
@@ -18640,6 +18648,14 @@
         "long": "114.174647"
     },
     {
+        "stop": "576CE2DBB51D5D4F",
+        "name_en": "TIN YAN ESTATE",
+        "name_tc": "天恩邨",
+        "name_sc": "天恩邨",
+        "lat": "22.464583",
+        "long": "113.997342"
+    },
+    {
         "stop": "577490AF159C4088",
         "name_en": "CHINA HONG KONG CITY (CHINA FERRY TERMINAL) B/T",
         "name_tc": "中港城(中港碼頭)總站",
@@ -19310,6 +19326,14 @@
         "name_sc": "青松观",
         "lat": "22.406168",
         "long": "113.971988"
+    },
+    {
+        "stop": "5AB6CD6B95BC66D3",
+        "name_en": "VIANNI COVE",
+        "name_tc": "慧景軒",
+        "name_sc": "慧景轩",
+        "lat": "22.465887",
+        "long": "114.005102"
     },
     {
         "stop": "5ABB7576D1BAC0E7",
@@ -25296,6 +25320,14 @@
         "long": "114.023033"
     },
     {
+        "stop": "76DF44F297F9C8A7",
+        "name_en": "MAYWOOD COURT",
+        "name_tc": "美湖居",
+        "name_sc": "美湖居",
+        "lat": "22.460660",
+        "long": "114.004697"
+    },
+    {
         "stop": "76E1845DB572DD12",
         "name_en": "YIP WONG ESTATE",
         "name_tc": "業旺邨",
@@ -30680,6 +30712,14 @@
         "long": "114.204749"
     },
     {
+        "stop": "9262242FFDFCFABA",
+        "name_en": "KENSWOOD COURT",
+        "name_tc": "景湖居",
+        "name_sc": "景湖居",
+        "lat": "22.457417",
+        "long": "114.005618"
+    },
+    {
         "stop": "92672FB7B8F1C0B1",
         "name_en": "CHUNG WA ROAD, EAST POINT CITY",
         "name_tc": "重華路 東港城",
@@ -36016,6 +36056,14 @@
         "long": "114.227752"
     },
     {
+        "stop": "AA56C01E7FB479EA",
+        "name_en": "TIN TSZ ESTATE",
+        "name_tc": "天慈邨",
+        "name_sc": "天慈邨",
+        "lat": "22.453110",
+        "long": "114.006267"
+    },
+    {
         "stop": "AA5A9E3D027C4083",
         "name_en": "HIN FAT ESTATE",
         "name_tc": "顯發邨",
@@ -39702,6 +39750,14 @@
         "name_sc": "屯门大会堂",
         "lat": "22.391970",
         "long": "113.976340"
+    },
+    {
+        "stop": "BC919DF1FD64734E",
+        "name_en": "HONG KONG WETLAND PARK",
+        "name_tc": "香港濕地公園",
+        "name_sc": "香港湿地公园",
+        "lat": "22.469742",
+        "long": "114.002805"
     },
     {
         "stop": "BC932662BA367CD0",
@@ -49062,6 +49118,14 @@
         "name_sc": "李屋村",
         "lat": "22.532997",
         "long": "114.152412"
+    },
+    {
+        "stop": "EA22AC793D0DED70",
+        "name_en": "HKFYG LEE SHAU KEE COLLEGE",
+        "name_tc": "香港青年協會李兆基書院",
+        "name_sc": "香港青年协会李兆基书院",
+        "lat": "22.463255",
+        "long": "114.004127"
     },
     {
         "stop": "EA2CFF27310EAEC3",
