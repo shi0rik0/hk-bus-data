@@ -232700,7 +232700,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "20",
-        "stop": "2A70ADF9A6812DD6",
+        "stop": "257A6E19DD7F156C",
         "stop_name_tc": "和宜合道運動場"
     },
     {
@@ -232892,7 +232892,7 @@
         "bound": "I",
         "service_type": "2",
         "seq": "22",
-        "stop": "2A70ADF9A6812DD6",
+        "stop": "257A6E19DD7F156C",
         "stop_name_tc": "和宜合道運動場"
     },
     {
@@ -272820,7 +272820,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "21",
-        "stop": "2A70ADF9A6812DD6",
+        "stop": "257A6E19DD7F156C",
         "stop_name_tc": "和宜合道運動場"
     },
     {
@@ -278974,6 +278974,534 @@
         "seq": "6",
         "stop": "E4415E645A9914EF",
         "stop_name_tc": "愉景廣場"
+    },
+    {
+        "route": "PN10",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "3B5FBD10AE27C017",
+        "stop_name_tc": "坑口 (名成街)"
+    },
+    {
+        "route": "PN10",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PN10",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "8125708E7EC47977",
+        "stop_name_tc": "半島酒店"
+    },
+    {
+        "route": "PN10",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "95A40BF00DBAB2B8",
+        "stop_name_tc": "星光大道"
+    },
+    {
+        "route": "PN10",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "8125708E7EC47977",
+        "stop_name_tc": "半島酒店"
+    },
+    {
+        "route": "PN10",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PN10",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "3B5FBD10AE27C017",
+        "stop_name_tc": "坑口 (名成街)"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "F493236404A4FABF",
+        "stop_name_tc": "元朗 形點"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "0678C85600B1A019",
+        "stop_name_tc": "屯門站(V City)"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "23EC94A5FAA1E5A3",
+        "stop_name_tc": "中環海濱"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "232DC1B2BE92C86F",
+        "stop_name_tc": "灣仔海濱"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "693C1DEE3AEEEE51",
+        "stop_name_tc": "軒尼詩道"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "1E5B31D284632D4B",
+        "stop_name_tc": "維多利亞公園"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "90C2A33012A6F44E",
+        "stop_name_tc": "香港維港凱悅尚萃酒店"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "1E5B31D284632D4B",
+        "stop_name_tc": "維多利亞公園"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "693C1DEE3AEEEE51",
+        "stop_name_tc": "軒尼詩道"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "232DC1B2BE92C86F",
+        "stop_name_tc": "灣仔海濱"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "23EC94A5FAA1E5A3",
+        "stop_name_tc": "中環海濱"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "0678C85600B1A019",
+        "stop_name_tc": "屯門站(V City)"
+    },
+    {
+        "route": "PN11",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "F493236404A4FABF",
+        "stop_name_tc": "元朗 形點"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "B1882202E2B36620",
+        "stop_name_tc": "白石角(科研路)"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "D23A43F56F61F40A",
+        "stop_name_tc": "火炭站"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "8C90768E30E981C6",
+        "stop_name_tc": "沙田大會堂"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "8125708E7EC47977",
+        "stop_name_tc": "半島酒店"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "95A40BF00DBAB2B8",
+        "stop_name_tc": "星光大道"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "8125708E7EC47977",
+        "stop_name_tc": "半島酒店"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "8C90768E30E981C6",
+        "stop_name_tc": "沙田大會堂"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "D23A43F56F61F40A",
+        "stop_name_tc": "火炭站"
+    },
+    {
+        "route": "PN12",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "B1882202E2B36620",
+        "stop_name_tc": "白石角(科研路)"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "34C7BB7CDA138D61",
+        "stop_name_tc": "寶琳新都城"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "3B5FBD10AE27C017",
+        "stop_name_tc": "坑口 (名成街)"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "90C2A33012A6F44E",
+        "stop_name_tc": "香港維港凱悅尚萃酒店"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "1E5B31D284632D4B",
+        "stop_name_tc": "維多利亞公園"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "693C1DEE3AEEEE51",
+        "stop_name_tc": "軒尼詩道"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "232DC1B2BE92C86F",
+        "stop_name_tc": "灣仔海濱"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "23EC94A5FAA1E5A3",
+        "stop_name_tc": "中環海濱"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "232DC1B2BE92C86F",
+        "stop_name_tc": "灣仔海濱"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "693C1DEE3AEEEE51",
+        "stop_name_tc": "軒尼詩道"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "1E5B31D284632D4B",
+        "stop_name_tc": "維多利亞公園"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "90C2A33012A6F44E",
+        "stop_name_tc": "香港維港凱悅尚萃酒店"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "3B5FBD10AE27C017",
+        "stop_name_tc": "坑口 (名成街)"
+    },
+    {
+        "route": "PN7",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "34C7BB7CDA138D61",
+        "stop_name_tc": "寶琳新都城"
+    },
+    {
+        "route": "PN8",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "36446A7FD39764D2",
+        "stop_name_tc": "東涌站"
+    },
+    {
+        "route": "PN8",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "658F28C339443C17",
+        "stop_name_tc": "奧運(海泓道)"
+    },
+    {
+        "route": "PN8",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PN8",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "8125708E7EC47977",
+        "stop_name_tc": "半島酒店"
+    },
+    {
+        "route": "PN8",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "95A40BF00DBAB2B8",
+        "stop_name_tc": "星光大道"
+    },
+    {
+        "route": "PN8",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "8125708E7EC47977",
+        "stop_name_tc": "半島酒店"
+    },
+    {
+        "route": "PN8",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PN8",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "658F28C339443C17",
+        "stop_name_tc": "奧運(海泓道)"
+    },
+    {
+        "route": "PN8",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "36446A7FD39764D2",
+        "stop_name_tc": "東涌站"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "7033D904840D5F18",
+        "stop_name_tc": "曼克頓山"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "05CE166B974E4A84",
+        "stop_name_tc": "大南西街"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "23EC94A5FAA1E5A3",
+        "stop_name_tc": "中環海濱"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "232DC1B2BE92C86F",
+        "stop_name_tc": "灣仔海濱"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "693C1DEE3AEEEE51",
+        "stop_name_tc": "軒尼詩道"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "1E5B31D284632D4B",
+        "stop_name_tc": "維多利亞公園"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "90C2A33012A6F44E",
+        "stop_name_tc": "香港維港凱悅尚萃酒店"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "1E5B31D284632D4B",
+        "stop_name_tc": "維多利亞公園"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "693C1DEE3AEEEE51",
+        "stop_name_tc": "軒尼詩道"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "232DC1B2BE92C86F",
+        "stop_name_tc": "灣仔海濱"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "23EC94A5FAA1E5A3",
+        "stop_name_tc": "中環海濱"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "860671A5FA383DA3",
+        "stop_name_tc": "泓景臺"
+    },
+    {
+        "route": "PN9",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "7033D904840D5F18",
+        "stop_name_tc": "曼克頓山"
     },
     {
         "route": "R33",

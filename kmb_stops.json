@@ -1056,6 +1056,14 @@
         "long": "114.007040"
     },
     {
+        "stop": "05CE166B974E4A84",
+        "name_en": "TAI NAN WEST STREET",
+        "name_tc": "大南西街",
+        "name_sc": "大南西街",
+        "lat": "22.336102",
+        "long": "114.149431"
+    },
+    {
         "stop": "05D5B529DB497B99",
         "name_en": "SHATIN CENTRAL BUS TERMINUS",
         "name_tc": "沙田市中心總站",
@@ -6344,6 +6352,14 @@
         "long": "114.185584"
     },
     {
+        "stop": "1E5B31D284632D4B",
+        "name_en": "Victoria Park",
+        "name_tc": "維多利亞公園",
+        "name_sc": "维多利亚公园",
+        "lat": "22.280452",
+        "long": "114.186862"
+    },
+    {
         "stop": "1E5EADCD9F424F07",
         "name_en": "TSIM SHA TSUI EAST (MODY ROAD)",
         "name_tc": "尖沙咀東（麼地道）",
@@ -7496,6 +7512,14 @@
         "long": "114.252464"
     },
     {
+        "stop": "23EC94A5FAA1E5A3",
+        "name_en": "CENTRAL HARBOURFRONT",
+        "name_tc": "中環海濱",
+        "name_sc": "中环海滨",
+        "lat": "22.286032",
+        "long": "114.161172"
+    },
+    {
         "stop": "23F3D6C7BDAD87EB",
         "name_en": "AIRPORT (GTC)",
         "name_tc": "機場地面運輸中心",
@@ -7897,7 +7921,7 @@
     },
     {
         "stop": "257A6E19DD7F156C",
-        "name_en": "WO YI HOP ROAD SPORTSGROUND",
+        "name_en": "WO YI HOP ROAD SPORTS GROUND",
         "name_tc": "和宜合道運動場",
         "name_sc": "和宜合道运动场",
         "lat": "22.373954",
@@ -8950,14 +8974,6 @@
         "name_sc": "上洋",
         "lat": "22.309901",
         "long": "114.284423"
-    },
-    {
-        "stop": "2A70ADF9A6812DD6",
-        "name_en": "WO YI HOP ROAD SPORTSGROUND",
-        "name_tc": "和宜合道運動場",
-        "name_sc": "和宜合道运动场",
-        "lat": "22.373954",
-        "long": "114.136349"
     },
     {
         "stop": "2A72F4041A7E6783",
@@ -11280,6 +11296,14 @@
         "long": "114.209990"
     },
     {
+        "stop": "34C7BB7CDA138D61",
+        "name_en": "METRO CITY (PO LAM)",
+        "name_tc": "寶琳新都城",
+        "name_sc": "宝琳新都城",
+        "lat": "22.322725",
+        "long": "114.257388"
+    },
+    {
         "stop": "34D946B93F15A107",
         "name_en": "KAN TAU WAI",
         "name_tc": "簡頭圍",
@@ -11614,6 +11638,14 @@
         "name_sc": "广福街市",
         "lat": "22.448762",
         "long": "114.174712"
+    },
+    {
+        "stop": "36446A7FD39764D2",
+        "name_en": "Tung Chung Station",
+        "name_tc": "東涌站",
+        "name_sc": "东涌站",
+        "lat": "22.290389",
+        "long": "113.939728"
     },
     {
         "stop": "364529AB163D8609",
@@ -12560,6 +12592,14 @@
         "long": "113.999204"
     },
     {
+        "stop": "3B5FBD10AE27C017",
+        "name_en": "HANG HAU (MING SHING STREET)",
+        "name_tc": "坑口 (名成街)",
+        "name_sc": "坑口 (名成街)",
+        "lat": "22.315701",
+        "long": "114.265331"
+    },
+    {
         "stop": "3B604DDE85F00A7B",
         "name_en": "NEW TREND PLAZA",
         "name_tc": "新時代廣場",
@@ -12641,7 +12681,7 @@
     },
     {
         "stop": "3BA9C90738A8600D",
-        "name_en": "PAK HUNG HOUSE, CHOI WAN ESTATE, SING YIN SECONDAR",
+        "name_en": "PAK HUNG HSE, CHOI WAN EST, SING YIN SEC. SCH",
         "name_tc": "彩雲邨白虹樓 聖言中學",
         "name_sc": "彩云邨白虹楼 圣言中学",
         "lat": "22.332289",
@@ -18913,7 +18953,7 @@
     },
     {
         "stop": "58611212645F0AB1",
-        "name_en": "PAK HUNG HOUSE, CHOI WAN ESTATE, SING YIN SEC. SCH",
+        "name_en": "PAK HUNG HSE, CHOI WAN EST, SING YIN SEC. SCH",
         "name_tc": "彩雲邨白虹樓 聖言中學",
         "name_sc": "彩云邨白虹楼 圣言中学",
         "lat": "22.332339",
@@ -21768,6 +21808,14 @@
         "long": "114.200529"
     },
     {
+        "stop": "658F28C339443C17",
+        "name_en": "Olympic (Hoi Wang Road)",
+        "name_tc": "奧運(海泓道)",
+        "name_sc": "奥运(海泓道)",
+        "lat": "22.314364",
+        "long": "114.164318"
+    },
+    {
         "stop": "659365A8AB2B98E9",
         "name_en": "TUNG HING HOUSE LEI TUNG ESTATE",
         "name_tc": "利東邨東興樓",
@@ -24014,6 +24062,14 @@
         "name_sc": "山翠苑",
         "lat": "22.269495",
         "long": "114.233561"
+    },
+    {
+        "stop": "7033D904840D5F18",
+        "name_en": "Manhattan Hill",
+        "name_tc": "曼克頓山",
+        "name_sc": "曼克顿山",
+        "lat": "22.334115",
+        "long": "114.142578"
     },
     {
         "stop": "70349D91EC82AFE1",
@@ -27264,6 +27320,14 @@
         "long": "114.105547"
     },
     {
+        "stop": "8125708E7EC47977",
+        "name_en": "The Peninsula",
+        "name_tc": "半島酒店",
+        "name_sc": "半岛酒店",
+        "lat": "22.294988",
+        "long": "114.171243"
+    },
+    {
         "stop": "81293E4174C24FD5",
         "name_en": "CHUNG NGA ROAD",
         "name_tc": "頌雅路",
@@ -27657,7 +27721,7 @@
     },
     {
         "stop": "82D2349255791B90",
-        "name_en": "PAK HUNG HOUSE, CHOI WAN ESTATE, SING YIN SEC. SCH",
+        "name_en": "PAK HUNG HSE, CHOI WAN EST, SING YIN SEC. SCH",
         "name_tc": "彩雲邨白虹樓 聖言中學",
         "name_sc": "彩云邨白虹楼 圣言中学",
         "lat": "22.332339",
@@ -28366,6 +28430,14 @@
         "name_sc": "圣罗撒书院",
         "lat": "22.381216",
         "long": "114.202641"
+    },
+    {
+        "stop": "860671A5FA383DA3",
+        "name_en": "BANYAN GARDEN",
+        "name_tc": "泓景臺",
+        "name_sc": "泓景台",
+        "lat": "22.335146",
+        "long": "114.147718"
     },
     {
         "stop": "8611CE1D516C6A6F",
@@ -31454,6 +31526,14 @@
         "name_sc": "衙前围道",
         "lat": "22.328386",
         "long": "114.186880"
+    },
+    {
+        "stop": "95A40BF00DBAB2B8",
+        "name_en": "Avenue of Stars",
+        "name_tc": "星光大道",
+        "name_sc": "星光大道",
+        "lat": "22.296511",
+        "long": "114.177189"
     },
     {
         "stop": "95A8334E0385A5E7",
@@ -44094,6 +44174,14 @@
         "name_sc": "慈民邨",
         "lat": "22.348542",
         "long": "114.202610"
+    },
+    {
+        "stop": "D23A43F56F61F40A",
+        "name_en": "FO TAN STATION",
+        "name_tc": "火炭站",
+        "name_sc": "火炭站",
+        "lat": "22.395053",
+        "long": "114.198254"
     },
     {
         "stop": "D23DB06513E5F202",
