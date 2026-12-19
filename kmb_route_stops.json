@@ -139951,6 +139951,34 @@
         "stop": "E62FE9EC6A0D8E35"
     },
     {
+        "route": "68R",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "DC81D1176824125F"
+    },
+    {
+        "route": "68R",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "65B07713A0DDFF22"
+    },
+    {
+        "route": "68R",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "65B07713A0DDFF22"
+    },
+    {
+        "route": "68R",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "DC81D1176824125F"
+    },
+    {
         "route": "68X",
         "bound": "I",
         "service_type": "1",
