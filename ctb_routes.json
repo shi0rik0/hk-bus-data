@@ -3560,12 +3560,12 @@
     {
         "co": "CTB",
         "route": "N20",
-        "orig_tc": "大角咀 (維港灣)",
-        "orig_en": "Tai Kok Tsui (Island Harbourview)",
-        "dest_tc": "啟德 (沐安街)",
-        "dest_en": "Kai Tak (Muk On Street)",
-        "orig_sc": "大角咀 (维港湾)",
-        "dest_sc": "启德 (沐安街)"
+        "orig_tc": "啟德郵輪碼頭",
+        "orig_en": "Kai Tak Cruise Terminal",
+        "dest_tc": "大角咀 (維港灣)",
+        "dest_en": "Tai Kok Tsui (Island Harbourview)",
+        "orig_sc": "启德邮轮码头",
+        "dest_sc": "大角咀 (维港湾)"
     },
     {
         "co": "CTB",
