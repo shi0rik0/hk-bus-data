@@ -15818,6 +15818,17 @@
         "dest_sc": "青衣(长宏邨)"
     },
     {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "orig_en": "TSING YI STATION",
+        "orig_tc": "青衣站",
+        "orig_sc": "青衣站",
+        "dest_en": "CHEUNG CHING (CIRCULAR)",
+        "dest_tc": "長青(循環線)",
+        "dest_sc": "长青(循环线)"
+    },
+    {
         "route": "N252",
         "bound": "O",
         "service_type": "1",
@@ -16212,6 +16223,17 @@
         "dest_en": "TUNG CHUNG STATION",
         "dest_tc": "東涌站",
         "dest_sc": "东涌站"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "orig_en": "TSUEN WAN STATION",
+        "orig_tc": "荃灣站",
+        "orig_sc": "荃湾站",
+        "dest_en": "TSING YI (CHEUNG WANG ESTATE)",
+        "dest_tc": "青衣(長宏邨)",
+        "dest_sc": "青衣(长宏邨)"
     },
     {
         "route": "N619",

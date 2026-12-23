@@ -66716,7 +66716,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "9",
-        "stop": "EE775A73D626A46E",
+        "stop": "4594DE819A18CA80",
         "stop_name_tc": "天平邨天怡樓"
     },
     {
@@ -66724,7 +66724,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "10",
-        "stop": "D417A444017171C6",
+        "stop": "64ECC536B1725CBE",
         "stop_name_tc": "龍豐花園"
     },
     {
@@ -66740,7 +66740,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "12",
-        "stop": "9170FC8FFFD12204",
+        "stop": "F118B7D39DA9A9C3",
         "stop_name_tc": "上水新成路"
     },
     {
@@ -66748,7 +66748,7 @@
         "bound": "O",
         "service_type": "1",
         "seq": "13",
-        "stop": "D2C1DACCC74B69C5",
+        "stop": "945D74B7F76C0FAD",
         "stop_name_tc": "龍琛路體育館"
     },
     {
@@ -210917,7 +210917,7 @@
         "service_type": "1",
         "seq": "1",
         "stop": "53889000AA9C33E2",
-        "stop_name_tc": "鑽石山站巴士總站"
+        "stop_name_tc": "鑽石山站 荷里活廣場"
     },
     {
         "route": "91M",
@@ -211461,7 +211461,7 @@
         "service_type": "1",
         "seq": "29",
         "stop": "53889000AA9C33E2",
-        "stop_name_tc": "鑽石山站巴士總站"
+        "stop_name_tc": "鑽石山站 荷里活廣場"
     },
     {
         "route": "91P",
@@ -211557,7 +211557,7 @@
         "service_type": "1",
         "seq": "1",
         "stop": "53889000AA9C33E2",
-        "stop_name_tc": "鑽石山站巴士總站"
+        "stop_name_tc": "鑽石山站 荷里活廣場"
     },
     {
         "route": "91P",
@@ -260016,6 +260016,206 @@
         "stop_name_tc": "長宏巴士總站"
     },
     {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "A7FCAD9C2AF7F468",
+        "stop_name_tc": "青衣站"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "AFC36FC71B4E124E",
+        "stop_name_tc": "青衣轉車站 -長安邨安湄樓"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "A2BE47AFF20CD4F6",
+        "stop_name_tc": "曉峰園"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "CC6B75E6D60B4C57",
+        "stop_name_tc": "長亨邨停車場"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "79842A7E2FC0844F",
+        "stop_name_tc": "長宏巴士總站"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "4E870B220826BEE0",
+        "stop_name_tc": "楓樹窩體育館"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "5AD2A4D21C226335",
+        "stop_name_tc": "青衣邨宜業樓"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "A454170B2B59B587",
+        "stop_name_tc": "綠悠雅苑"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "D6E7412666B1175B",
+        "stop_name_tc": "翠怡花園"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "AB87BD2749FFEACA",
+        "stop_name_tc": "長青邨青梅樓"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "43398296F1D1BD48",
+        "stop_name_tc": "長康邨康富樓"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "65D1B50CC2E45985",
+        "stop_name_tc": "長康邨康盛樓"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "67F3E54FF145BA65",
+        "stop_name_tc": "長康邨康豐樓"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "14",
+        "stop": "F93448A5F1168FB1",
+        "stop_name_tc": "長康邨康祥樓"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "15",
+        "stop": "DFB7FD5832A4BA4E",
+        "stop_name_tc": "青盛苑"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "16",
+        "stop": "0F60AAE48C3B22EE",
+        "stop_name_tc": "長青巴士總站"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "17",
+        "stop": "1A37A52F97A04C81",
+        "stop_name_tc": "長青邨青槐樓"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "18",
+        "stop": "5B5107DB7CE969DE",
+        "stop_name_tc": "青富商場"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "19",
+        "stop": "333E9F98EEB84849",
+        "stop_name_tc": "青富苑"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "20",
+        "stop": "B085DDE8E381E370",
+        "stop_name_tc": "長青邨青桃樓"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "21",
+        "stop": "59B81980AC8F7878",
+        "stop_name_tc": "青衣警署"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "22",
+        "stop": "143D7489C808BD46",
+        "stop_name_tc": "青衣街市"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "23",
+        "stop": "F4FC91D18962C4D0",
+        "stop_name_tc": "青衣運動場"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "24",
+        "stop": "624D05A1E7A5A045",
+        "stop_name_tc": "盈翠半島"
+    },
+    {
+        "route": "N243",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "25",
+        "stop": "A7FCAD9C2AF7F468",
+        "stop_name_tc": "青衣站"
+    },
+    {
         "route": "N252",
         "bound": "O",
         "service_type": "1",
@@ -270030,6 +270230,174 @@
         "seq": "34",
         "stop": "E2BB3825832556CA",
         "stop_name_tc": "東涌站巴士總站"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "520D0D5DB7FAB41C",
+        "stop_name_tc": "荃灣站巴士總站"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "92A8281D80524F78",
+        "stop_name_tc": "荃灣大河道"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "CDEB07C7C0841D5B",
+        "stop_name_tc": "戴麟趾夫人診所"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "F9F75324B8F1D7E3",
+        "stop_name_tc": "荃灣鹹田街"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "FE90421D0B82E691",
+        "stop_name_tc": "名逸居"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "F9F4E00007242BED",
+        "stop_name_tc": "青衣轉車站 - 長安總站"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "4E870B220826BEE0",
+        "stop_name_tc": "楓樹窩體育館"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "5AD2A4D21C226335",
+        "stop_name_tc": "青衣邨宜業樓"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "A454170B2B59B587",
+        "stop_name_tc": "綠悠雅苑"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "D6E7412666B1175B",
+        "stop_name_tc": "翠怡花園"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "21A1859E80CD542A",
+        "stop_name_tc": "青衣工業中心"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "6DF1AF2871D4B7D9",
+        "stop_name_tc": "長青邨青桃樓"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "5B5107DB7CE969DE",
+        "stop_name_tc": "青富商場"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "14",
+        "stop": "333E9F98EEB84849",
+        "stop_name_tc": "青富苑"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "15",
+        "stop": "196A1E44C305C174",
+        "stop_name_tc": "美景花園"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "16",
+        "stop": "BDE0F1679E1C8ABF",
+        "stop_name_tc": "長青巴士總站"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "17",
+        "stop": "13458794A52910B0",
+        "stop_name_tc": "青盛苑"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "18",
+        "stop": "3F13933D0157CFCF",
+        "stop_name_tc": "青華苑"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "19",
+        "stop": "A2BE47AFF20CD4F6",
+        "stop_name_tc": "曉峰園"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "20",
+        "stop": "CC6B75E6D60B4C57",
+        "stop_name_tc": "長亨邨停車場"
+    },
+    {
+        "route": "N43",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "21",
+        "stop": "79842A7E2FC0844F",
+        "stop_name_tc": "長宏巴士總站"
     },
     {
         "route": "N619",
