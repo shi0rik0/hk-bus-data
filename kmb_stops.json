@@ -39952,14 +39952,6 @@
         "long": "114.110501"
     },
     {
-        "stop": "BD7F4A65B230DDB2",
-        "name_en": "ROYAL GREEN",
-        "name_tc": "御皇庭",
-        "name_sc": "御皇庭",
-        "lat": "22.494589",
-        "long": "114.126142"
-    },
-    {
         "stop": "BD830C5E8AAE1C74",
         "name_en": "TUEN MUN CENTRAL BUS TERMINUS",
         "name_tc": "屯門市中心總站",
@@ -43174,14 +43166,6 @@
         "name_sc": "欣翠花园",
         "lat": "22.495515",
         "long": "114.131539"
-    },
-    {
-        "stop": "CCED20D6135C0347",
-        "name_en": "8 ROYAL GREEN",
-        "name_tc": "御景峰",
-        "name_sc": "御景峰",
-        "lat": "22.495680",
-        "long": "114.128132"
     },
     {
         "stop": "CCF8DAC87BE8707F",

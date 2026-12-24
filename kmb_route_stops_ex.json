@@ -253500,7 +253500,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "12",
-        "stop": "BD7F4A65B230DDB2",
+        "stop": "4A76CDB32FA69BC6",
         "stop_name_tc": "御皇庭"
     },
     {
@@ -253508,7 +253508,7 @@
         "bound": "I",
         "service_type": "1",
         "seq": "13",
-        "stop": "CCED20D6135C0347",
+        "stop": "6F11F73C749338DB",
         "stop_name_tc": "御景峰"
     },
     {
@@ -270400,6 +270400,478 @@
         "stop_name_tc": "長宏巴士總站"
     },
     {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "E959938F3B4FF318",
+        "stop_name_tc": "中環(林士街)總站"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "8379C4B1265C27F7",
+        "stop_name_tc": "怡和大廈"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "EFFD42714E298795",
+        "stop_name_tc": "大會堂"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "3FCC00D1D01ACD28",
+        "stop_name_tc": "金鐘站"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "A056B01075AF64CD",
+        "stop_name_tc": "盧押道"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "2641DD1F88AF7A01",
+        "stop_name_tc": "菲林明道"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "B241331CC87A36D4",
+        "stop_name_tc": "史釗域道"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "B4F3F0D547580CE2",
+        "stop_name_tc": "杜老誌道"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "A0E544B7B849C7CC",
+        "stop_name_tc": "灣仔消防局"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "AAD91FB98A0825DF",
+        "stop_name_tc": "百德新街"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "0B8392BEB388E9E7",
+        "stop_name_tc": "維多利亞公園"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "678E66E67D8F1989",
+        "stop_name_tc": "銀幕街"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "5256A9BB88266375",
+        "stop_name_tc": "七海商業中心"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "14",
+        "stop": "816F423684877612",
+        "stop_name_tc": "電廠街"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "15",
+        "stop": "7C0F745B04C9AD36",
+        "stop_name_tc": "糖水道"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "16",
+        "stop": "42D724879F2DDDFB",
+        "stop_name_tc": "書局街"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "17",
+        "stop": "44B5723F025DF0DA",
+        "stop_name_tc": "港運城"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "18",
+        "stop": "D678B3364437D16B",
+        "stop_name_tc": "東隧轉車站"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "19",
+        "stop": "2EF9764BE18FC290",
+        "stop_name_tc": "藍田站"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "20",
+        "stop": "ED8812E232F6958A",
+        "stop_name_tc": "觀塘警署"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "21",
+        "stop": "1FBAAE29AF1CA50E",
+        "stop_name_tc": "秀茂坪邨秀暉樓"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "22",
+        "stop": "466BC4C1908A1A06",
+        "stop_name_tc": "寶達邨轉車站"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "23",
+        "stop": "AA52228890817D12",
+        "stop_name_tc": "安達邨善達樓"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "24",
+        "stop": "389B25932AD10BA3",
+        "stop_name_tc": "安達邨愛達樓"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "25",
+        "stop": "FF68304E8C1FF0B1",
+        "stop_name_tc": "安泰邨錦泰樓"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "26",
+        "stop": "1FE4FBC2DB90CF80",
+        "stop_name_tc": "安健道"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "27",
+        "stop": "1FA045AFCD07D796",
+        "stop_name_tc": "安秀苑"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "28",
+        "stop": "0BACBE7BF15833EC",
+        "stop_name_tc": "安麗苑"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "29",
+        "stop": "CABB1AAE412C6049",
+        "stop_name_tc": "安柏苑"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "30",
+        "stop": "3F64427262A691C1",
+        "stop_name_tc": "安楹苑"
+    },
+    {
+        "route": "N600",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "31",
+        "stop": "10D72CAA8930BA36",
+        "stop_name_tc": "安達臣總站"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "7943A971791CA7AE",
+        "stop_name_tc": "中環渡輪碼頭"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "6436DFC118C4367A",
+        "stop_name_tc": "林士街"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "FFB52BC25F0AB482",
+        "stop_name_tc": "中環街市"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "46CB01C7F12428A3",
+        "stop_name_tc": "德忌利士街"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "D5FEF340EE98A7E8",
+        "stop_name_tc": "皇后像廣場"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "3FCC00D1D01ACD28",
+        "stop_name_tc": "金鐘站"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "AD1B202B678A3B56",
+        "stop_name_tc": "軍器廠街"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "C88DEC0AF0D1102B",
+        "stop_name_tc": "菲林明道"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "B241331CC87A36D4",
+        "stop_name_tc": "史釗域道"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "B4F3F0D547580CE2",
+        "stop_name_tc": "杜老誌道"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "F1A22B170518051B",
+        "stop_name_tc": "灣仔消防局"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "3DB9E473F29FCDEE",
+        "stop_name_tc": "百德新街"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "84C5EBC00642536A",
+        "stop_name_tc": "維多利亞公園"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "14",
+        "stop": "42E86F97FAC8F719",
+        "stop_name_tc": "興發街"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "15",
+        "stop": "D678B3364437D16B",
+        "stop_name_tc": "東隧轉車站"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "16",
+        "stop": "9C839C3824F47A6A",
+        "stop_name_tc": "聖安當女書院"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "17",
+        "stop": "CB4BB0008A87E4FC",
+        "stop_name_tc": "油塘邨"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "18",
+        "stop": "40FF132FB8E77051",
+        "stop_name_tc": "高怡邨"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "19",
+        "stop": "B08CA4B3CDCF142A",
+        "stop_name_tc": "高俊苑"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "20",
+        "stop": "CF18D17DE7B40350",
+        "stop_name_tc": "康栢苑金栢閣"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "21",
+        "stop": "736E84A8060D2AB9",
+        "stop_name_tc": "康栢苑龍栢閣"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "22",
+        "stop": "CB4B52222877C32F",
+        "stop_name_tc": "康雅苑"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "23",
+        "stop": "6B9496267BEFF02A",
+        "stop_name_tc": "德田邨德康樓"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "24",
+        "stop": "B9D7AE7CB0C56556",
+        "stop_name_tc": "德田邨德敬樓"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "25",
+        "stop": "DA29C9192B8D12DC",
+        "stop_name_tc": "康逸苑"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "26",
+        "stop": "23727783D2D3E994",
+        "stop_name_tc": "藍田綜合大樓"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "27",
+        "stop": "EF17FDCDDF170D38",
+        "stop_name_tc": "平田邨平真樓"
+    },
+    {
+        "route": "N603",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "28",
+        "stop": "F73D15363D3CA881",
+        "stop_name_tc": "平田"
+    },
+    {
         "route": "N619",
         "bound": "I",
         "service_type": "1",
@@ -271078,6 +271550,166 @@
         "seq": "19",
         "stop": "FA265A8238AD5E8D",
         "stop_name_tc": "逸東邨巴士總站"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "7910B0EBDD33B71B",
+        "stop_name_tc": "大埔墟站巴士總站"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "56C003E99C21984A",
+        "stop_name_tc": "大埔墟街市"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "6219234626AC9DD5",
+        "stop_name_tc": "大埔寶鄉街"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "DA30F5393480B81D",
+        "stop_name_tc": "廣福道轉車站 - 寶鄉橋"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "6716018C3EE42733",
+        "stop_name_tc": "大埔安祥路"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "1A0BF02F827F6A20",
+        "stop_name_tc": "大埔安慈路"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "CCC4773031BC0FD8",
+        "stop_name_tc": "太和廣場"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "2A86FE3FCDB9760B",
+        "stop_name_tc": "帝欣苑"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "5FCD0D727920EC65",
+        "stop_name_tc": "康樂園"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "0B786699889F0AEB",
+        "stop_name_tc": "較寮下"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "A53F6592C4173B4E",
+        "stop_name_tc": "坑下甫"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "A61CDC435D1C6C37",
+        "stop_name_tc": "放馬莆(林村許願樹)"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "B473A39CEDD5069D",
+        "stop_name_tc": "鍾屋村"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "14",
+        "stop": "2A092A3FB143443A",
+        "stop_name_tc": "新村"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "15",
+        "stop": "BEEF3ECF24FF4F1A",
+        "stop_name_tc": "新塘"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "16",
+        "stop": "A26AAC44AD49B9DB",
+        "stop_name_tc": "坪朗"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "17",
+        "stop": "51AFF58670A6BE9B",
+        "stop_name_tc": "大庵"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "18",
+        "stop": "C97D9654FC4427C9",
+        "stop_name_tc": "麻布尾"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "19",
+        "stop": "42B5697C975C3953",
+        "stop_name_tc": "寨乪"
+    },
+    {
+        "route": "N64P",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "20",
+        "stop": "B4C010DBFBD55834",
+        "stop_name_tc": "梧桐寨 (白牛石)"
     },
     {
         "route": "N680",
