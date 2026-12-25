@@ -6312,6 +6312,14 @@
         "long": "114.162332"
     },
     {
+        "stop": "1E2DFBC0B93C9D2A",
+        "name_en": "HEUNG TSZ ROAD",
+        "name_tc": "鄉梓路",
+        "name_sc": "乡梓路",
+        "lat": "22.506027",
+        "long": "114.095114"
+    },
+    {
         "stop": "1E3A342DF7D5B8B5",
         "name_en": "apm MILLENNIUM CITY 5",
         "name_tc": "apm創紀之城5期",
@@ -32200,6 +32208,14 @@
         "long": "114.226094"
     },
     {
+        "stop": "990E5EA9ABBE439D",
+        "name_en": "KWU TUNG NORTH BUS TERMINUS",
+        "name_tc": "古洞北巴士總站",
+        "name_sc": "古洞北巴士总站",
+        "lat": "22.505908",
+        "long": "114.096924"
+    },
+    {
         "stop": "991E47DBD416B908",
         "name_en": "EASTERN HARBOUR TUNNEL BBI",
         "name_tc": "東隧轉車站",
@@ -34990,14 +35006,6 @@
         "name_sc": "旺角站",
         "lat": "22.319436",
         "long": "114.170734"
-    },
-    {
-        "stop": "A5CCD492A487E458",
-        "name_en": "KWU TUNG NORTH",
-        "name_tc": "古洞北",
-        "name_sc": "古洞北",
-        "lat": "22.505689",
-        "long": "114.098421"
     },
     {
         "stop": "A5DE9A3DBEC7127C",
