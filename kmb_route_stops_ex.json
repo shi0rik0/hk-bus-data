@@ -66768,46 +66768,6 @@
         "stop_name_tc": "翠麗花園"
     },
     {
-        "route": "270",
-        "bound": "O",
-        "service_type": "2",
-        "seq": "1",
-        "stop": "EBE1766B508217AF",
-        "stop_name_tc": "天平邨總站"
-    },
-    {
-        "route": "270",
-        "bound": "O",
-        "service_type": "2",
-        "seq": "2",
-        "stop": "D876A83244ECB838",
-        "stop_name_tc": "上水轉車站 - 上水站"
-    },
-    {
-        "route": "270",
-        "bound": "O",
-        "service_type": "2",
-        "seq": "3",
-        "stop": "F118B7D39DA9A9C3",
-        "stop_name_tc": "上水新成路"
-    },
-    {
-        "route": "270",
-        "bound": "O",
-        "service_type": "2",
-        "seq": "4",
-        "stop": "11B894BF379B1BFC",
-        "stop_name_tc": "鳳南路"
-    },
-    {
-        "route": "270",
-        "bound": "O",
-        "service_type": "2",
-        "seq": "5",
-        "stop": "DE9F24A5FF5A89E9",
-        "stop_name_tc": "翠麗花園"
-    },
-    {
         "route": "270A",
         "bound": "I",
         "service_type": "1",
@@ -129337,41 +129297,97 @@
     },
     {
         "route": "49",
-        "bound": "I",
+        "bound": "O",
         "service_type": "1",
-        "seq": "35",
-        "stop": "0F60AAE48C3B22EE",
-        "stop_name_tc": "長青巴士總站"
-    },
-    {
-        "route": "49",
-        "bound": "I",
-        "service_type": "1",
-        "seq": "36",
-        "stop": "0CFB814CB6C356C1",
-        "stop_name_tc": "長青邨青槐樓"
-    },
-    {
-        "route": "49",
-        "bound": "I",
-        "service_type": "1",
-        "seq": "37",
-        "stop": "5B5107DB7CE969DE",
-        "stop_name_tc": "青富商場"
-    },
-    {
-        "route": "49",
-        "bound": "I",
-        "service_type": "1",
-        "seq": "38",
-        "stop": "56579F66F45EDD3F",
-        "stop_name_tc": "青富苑(落客站)"
+        "seq": "1",
+        "stop": "C5074D083891BB43",
+        "stop_name_tc": "青衣碼頭總站"
     },
     {
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "1",
+        "seq": "2",
+        "stop": "5BDACC01F1655F27",
+        "stop_name_tc": "翠怡花園"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "AB87BD2749FFEACA",
+        "stop_name_tc": "長青邨青梅樓"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "43398296F1D1BD48",
+        "stop_name_tc": "長康邨康富樓"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "65D1B50CC2E45985",
+        "stop_name_tc": "長康邨康盛樓"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "67F3E54FF145BA65",
+        "stop_name_tc": "長康邨康豐樓"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "F93448A5F1168FB1",
+        "stop_name_tc": "長康邨康祥樓"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "3A9EE9221AB3E27C",
+        "stop_name_tc": "青盛苑"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "3406C1A9DA760403",
+        "stop_name_tc": "長青巴士總站"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "6E24D2D895228AC3",
+        "stop_name_tc": "長青邨青槐樓"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "5B5107DB7CE969DE",
+        "stop_name_tc": "青富商場"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
         "stop": "07F45B3B36DFDDAE",
         "stop_name_tc": "青富苑"
     },
@@ -129379,119 +129395,15 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "2",
-        "stop": "196A1E44C305C174",
-        "stop_name_tc": "美景花園"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "3",
-        "stop": "BDE0F1679E1C8ABF",
-        "stop_name_tc": "長青巴士總站"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "4",
-        "stop": "13458794A52910B0",
-        "stop_name_tc": "青盛苑"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "5",
-        "stop": "67DFAB691BECE339",
-        "stop_name_tc": "長康邨康順樓"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "6",
-        "stop": "6D016EBFA090D535",
-        "stop_name_tc": "職安健學院"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "7",
-        "stop": "04D3244DD2B38746",
-        "stop_name_tc": "長康邨康富樓"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "8",
-        "stop": "59B81980AC8F7878",
-        "stop_name_tc": "青衣警署"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "9",
-        "stop": "3D1F700E1D244C5A",
-        "stop_name_tc": "綠悠雅苑"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "10",
-        "stop": "42AC6356E7A6D159",
-        "stop_name_tc": "青衣邨宜業樓"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "11",
-        "stop": "8D7CB6C3D48258D6",
-        "stop_name_tc": "楓樹窩體育館"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "12",
-        "stop": "79842A7E2FC0844F",
-        "stop_name_tc": "長宏巴士總站"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
         "seq": "13",
-        "stop": "FF5CF18C5510B901",
-        "stop_name_tc": "長亨邨商場"
+        "stop": "CA60760D2303E6D0",
+        "stop_name_tc": "長青邨青桃樓"
     },
     {
         "route": "49",
         "bound": "O",
         "service_type": "1",
         "seq": "14",
-        "stop": "7E50BA0974C3B983",
-        "stop_name_tc": "長亨邨"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "15",
-        "stop": "28725EBEC5C8EC40",
-        "stop_name_tc": "青衣轉車站 - 長安總站"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "16",
         "stop": "6085C420AB7E6FF9",
         "stop_name_tc": "佐敦道,高鐵站"
     },
@@ -129499,7 +129411,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "17",
+        "seq": "15",
         "stop": "4C49804674904130",
         "stop_name_tc": "上海街 廟街夜市"
     },
@@ -129507,7 +129419,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "18",
+        "seq": "16",
         "stop": "8864CF7D3E4B1EF6",
         "stop_name_tc": "佐敦志和街"
     },
@@ -129515,7 +129427,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "19",
+        "seq": "17",
         "stop": "AA97FFC49AE957A5",
         "stop_name_tc": "紅磡山谷道"
     },
@@ -129523,23 +129435,31 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
+        "seq": "18",
+        "stop": "416B7606A9A5FEEB",
+        "stop_name_tc": "啟隧轉車站 - 啟成街"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "19",
+        "stop": "327E4BC13954EA86",
+        "stop_name_tc": "臨華街遊樂場"
+    },
+    {
+        "route": "49",
+        "bound": "O",
+        "service_type": "1",
         "seq": "20",
-        "stop": "BE27F066CF40DF7D",
-        "stop_name_tc": "啟隧轉車站-啟福道"
+        "stop": "81C6D8E74259157E",
+        "stop_name_tc": "常怡道 MEGABOX"
     },
     {
         "route": "49",
         "bound": "O",
         "service_type": "1",
         "seq": "21",
-        "stop": "07521BB848913F74",
-        "stop_name_tc": "九龍灣宏通街"
-    },
-    {
-        "route": "49",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "22",
         "stop": "5D8FCEF2915882FD",
         "stop_name_tc": "觀塘順業街"
     },
@@ -129547,7 +129467,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "23",
+        "seq": "22",
         "stop": "C2605DED84199B84",
         "stop_name_tc": "觀塘勵業街"
     },
@@ -129555,7 +129475,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "24",
+        "seq": "23",
         "stop": "BF8E440F5584D39D",
         "stop_name_tc": "觀塘巧明街"
     },
@@ -129563,7 +129483,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "25",
+        "seq": "24",
         "stop": "8A928A173E67CD96",
         "stop_name_tc": "觀塘駿業街"
     },
@@ -129571,7 +129491,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "26",
+        "seq": "25",
         "stop": "97D1981DE7ECBCE7",
         "stop_name_tc": "將軍澳隧道轉車站"
     },
@@ -129579,7 +129499,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "27",
+        "seq": "26",
         "stop": "DF7F22DF4F8A9D11",
         "stop_name_tc": "景林邨景榕樓"
     },
@@ -129587,7 +129507,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "28",
+        "seq": "27",
         "stop": "7613538D58A9C452",
         "stop_name_tc": "厚德邨"
     },
@@ -129595,7 +129515,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "29",
+        "seq": "28",
         "stop": "F9853D9712072CCB",
         "stop_name_tc": "坑口(北)(將軍澳醫院)"
     },
@@ -129603,7 +129523,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "30",
+        "seq": "29",
         "stop": "D32019CB6290C2EF",
         "stop_name_tc": "煜明苑"
     },
@@ -129611,7 +129531,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "31",
+        "seq": "30",
         "stop": "4E7C1C7F6D191BCB",
         "stop_name_tc": "蓬萊路"
     },
@@ -129619,7 +129539,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "32",
+        "seq": "31",
         "stop": "815BC43527FD9247",
         "stop_name_tc": "百勝角"
     },
@@ -129627,7 +129547,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "33",
+        "seq": "32",
         "stop": "B3F2EC8E42FA3184",
         "stop_name_tc": "峻瀅 日出康城"
     },
@@ -129635,7 +129555,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "34",
+        "seq": "33",
         "stop": "2307DECBF51E9D7F",
         "stop_name_tc": "日出康城領凱"
     },
@@ -129643,7 +129563,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "35",
+        "seq": "34",
         "stop": "13B87ED5725EE00D",
         "stop_name_tc": "大赤沙消防局"
     },
@@ -129651,7 +129571,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "36",
+        "seq": "35",
         "stop": "4A195F954ACD67C5",
         "stop_name_tc": "駿日街"
     },
@@ -129659,7 +129579,7 @@
         "route": "49",
         "bound": "O",
         "service_type": "1",
-        "seq": "37",
+        "seq": "36",
         "stop": "27EF80951F8ED49E",
         "stop_name_tc": "將軍澳工業邨巴士總站"
     },
@@ -129902,6 +129822,950 @@
         "seq": "14",
         "stop": "716D84D1B7EA256E",
         "stop_name_tc": "荃灣西站巴士總站(落客站)"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "27EF80951F8ED49E",
+        "stop_name_tc": "將軍澳工業邨巴士總站"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "155312688CBEC518",
+        "stop_name_tc": "駿宏街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "30ABA5259B66B883",
+        "stop_name_tc": "駿昌街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "07142A6203E50A47",
+        "stop_name_tc": "日出康城領都"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "E92E009DE3307F85",
+        "stop_name_tc": "日出康城首都"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "0A1D83D50B49933D",
+        "stop_name_tc": "百勝角"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "38A37564B3F3CACF",
+        "stop_name_tc": "清水灣半島"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "69B96A44A754E404",
+        "stop_name_tc": "煜明苑"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "76AA75F4BF183FB3",
+        "stop_name_tc": "明德邨"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "ECD84D5B8C52642B",
+        "stop_name_tc": "厚德邨"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "6A01E709D806A5D6",
+        "stop_name_tc": "頌明苑"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "5BEC0CCDD7EE4A8C",
+        "stop_name_tc": "將軍澳隧道轉車站"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "70CD99F4D487740A",
+        "stop_name_tc": "觀塘巧明街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "14",
+        "stop": "992F89F2265F8D8D",
+        "stop_name_tc": "觀塘順業街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "15",
+        "stop": "A21BEB6F4E6D43E6",
+        "stop_name_tc": "九龍灣常悅道 MEGABOX"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "16",
+        "stop": "1E71CBFE8560B0EF",
+        "stop_name_tc": "九龍灣臨華街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "17",
+        "stop": "29ED2073D6C52B5A",
+        "stop_name_tc": "香港輔助警察隊總部"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "18",
+        "stop": "F90ED764C7A95649",
+        "stop_name_tc": "啟隧轉車站 - 宏展街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "19",
+        "stop": "190F209646059000",
+        "stop_name_tc": "九龍佑寧堂"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "20",
+        "stop": "F053C0080D5D5B62",
+        "stop_name_tc": "白加士街 廟街夜市"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "21",
+        "stop": "076E1E9D5874C41D",
+        "stop_name_tc": "佐敦炮台街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "22",
+        "stop": "7B4FD0F182DCC294",
+        "stop_name_tc": "佐敦道,高鐵站"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "23",
+        "stop": "59B81980AC8F7878",
+        "stop_name_tc": "青衣警署"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "24",
+        "stop": "3D1F700E1D244C5A",
+        "stop_name_tc": "綠悠雅苑"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "25",
+        "stop": "42AC6356E7A6D159",
+        "stop_name_tc": "青衣邨宜業樓"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "26",
+        "stop": "8D7CB6C3D48258D6",
+        "stop_name_tc": "楓樹窩體育館"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "27",
+        "stop": "5D919BA157405E33",
+        "stop_name_tc": "青衣轉車站 - 長安總站"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "28",
+        "stop": "CA1C0FB0345F9675",
+        "stop_name_tc": "長亨邨"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "29",
+        "stop": "A2BE47AFF20CD4F6",
+        "stop_name_tc": "曉峰園"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "30",
+        "stop": "CC6B75E6D60B4C57",
+        "stop_name_tc": "長亨邨停車場"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "31",
+        "stop": "79842A7E2FC0844F",
+        "stop_name_tc": "長宏巴士總站"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "27EF80951F8ED49E",
+        "stop_name_tc": "將軍澳工業邨巴士總站"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "155312688CBEC518",
+        "stop_name_tc": "駿宏街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "30ABA5259B66B883",
+        "stop_name_tc": "駿昌街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "07142A6203E50A47",
+        "stop_name_tc": "日出康城領都"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "E92E009DE3307F85",
+        "stop_name_tc": "日出康城首都"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "6",
+        "stop": "0A1D83D50B49933D",
+        "stop_name_tc": "百勝角"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "7",
+        "stop": "38A37564B3F3CACF",
+        "stop_name_tc": "清水灣半島"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "8",
+        "stop": "69B96A44A754E404",
+        "stop_name_tc": "煜明苑"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "9",
+        "stop": "76AA75F4BF183FB3",
+        "stop_name_tc": "明德邨"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "10",
+        "stop": "ECD84D5B8C52642B",
+        "stop_name_tc": "厚德邨"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "11",
+        "stop": "6A01E709D806A5D6",
+        "stop_name_tc": "頌明苑"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "12",
+        "stop": "5BEC0CCDD7EE4A8C",
+        "stop_name_tc": "將軍澳隧道轉車站"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "13",
+        "stop": "70CD99F4D487740A",
+        "stop_name_tc": "觀塘巧明街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "14",
+        "stop": "992F89F2265F8D8D",
+        "stop_name_tc": "觀塘順業街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "15",
+        "stop": "A21BEB6F4E6D43E6",
+        "stop_name_tc": "九龍灣常悅道 MEGABOX"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "16",
+        "stop": "1E71CBFE8560B0EF",
+        "stop_name_tc": "九龍灣臨華街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "17",
+        "stop": "29ED2073D6C52B5A",
+        "stop_name_tc": "香港輔助警察隊總部"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "18",
+        "stop": "F90ED764C7A95649",
+        "stop_name_tc": "啟隧轉車站 - 宏展街"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "19",
+        "stop": "59B81980AC8F7878",
+        "stop_name_tc": "青衣警署"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "20",
+        "stop": "3D1F700E1D244C5A",
+        "stop_name_tc": "綠悠雅苑"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "21",
+        "stop": "42AC6356E7A6D159",
+        "stop_name_tc": "青衣邨宜業樓"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "22",
+        "stop": "8D7CB6C3D48258D6",
+        "stop_name_tc": "楓樹窩體育館"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "23",
+        "stop": "5D919BA157405E33",
+        "stop_name_tc": "青衣轉車站 - 長安總站"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "24",
+        "stop": "CA1C0FB0345F9675",
+        "stop_name_tc": "長亨邨"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "25",
+        "stop": "A2BE47AFF20CD4F6",
+        "stop_name_tc": "曉峰園"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "26",
+        "stop": "CC6B75E6D60B4C57",
+        "stop_name_tc": "長亨邨停車場"
+    },
+    {
+        "route": "49E",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "27",
+        "stop": "79842A7E2FC0844F",
+        "stop_name_tc": "長宏巴士總站"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "79842A7E2FC0844F",
+        "stop_name_tc": "長宏巴士總站"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "FF5CF18C5510B901",
+        "stop_name_tc": "長亨邨商場"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "7E50BA0974C3B983",
+        "stop_name_tc": "長亨邨"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "28725EBEC5C8EC40",
+        "stop_name_tc": "青衣轉車站 - 長安總站"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "4E870B220826BEE0",
+        "stop_name_tc": "楓樹窩體育館"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "5AD2A4D21C226335",
+        "stop_name_tc": "青衣邨宜業樓"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "A454170B2B59B587",
+        "stop_name_tc": "綠悠雅苑"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "5BDACC01F1655F27",
+        "stop_name_tc": "翠怡花園"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "21A1859E80CD542A",
+        "stop_name_tc": "青衣工業中心"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "6085C420AB7E6FF9",
+        "stop_name_tc": "佐敦道,高鐵站"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "4C49804674904130",
+        "stop_name_tc": "上海街 廟街夜市"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "12",
+        "stop": "8864CF7D3E4B1EF6",
+        "stop_name_tc": "佐敦志和街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "13",
+        "stop": "AA97FFC49AE957A5",
+        "stop_name_tc": "紅磡山谷道"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "14",
+        "stop": "416B7606A9A5FEEB",
+        "stop_name_tc": "啟隧轉車站 - 啟成街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "15",
+        "stop": "327E4BC13954EA86",
+        "stop_name_tc": "臨華街遊樂場"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "16",
+        "stop": "81C6D8E74259157E",
+        "stop_name_tc": "常怡道 MEGABOX"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "17",
+        "stop": "5D8FCEF2915882FD",
+        "stop_name_tc": "觀塘順業街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "18",
+        "stop": "C2605DED84199B84",
+        "stop_name_tc": "觀塘勵業街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "19",
+        "stop": "BF8E440F5584D39D",
+        "stop_name_tc": "觀塘巧明街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "20",
+        "stop": "8A928A173E67CD96",
+        "stop_name_tc": "觀塘駿業街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "21",
+        "stop": "97D1981DE7ECBCE7",
+        "stop_name_tc": "將軍澳隧道轉車站"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "22",
+        "stop": "DF7F22DF4F8A9D11",
+        "stop_name_tc": "景林邨景榕樓"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "23",
+        "stop": "7613538D58A9C452",
+        "stop_name_tc": "厚德邨"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "24",
+        "stop": "F9853D9712072CCB",
+        "stop_name_tc": "坑口(北)(將軍澳醫院)"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "25",
+        "stop": "D32019CB6290C2EF",
+        "stop_name_tc": "煜明苑"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "26",
+        "stop": "4E7C1C7F6D191BCB",
+        "stop_name_tc": "蓬萊路"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "27",
+        "stop": "815BC43527FD9247",
+        "stop_name_tc": "百勝角"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "28",
+        "stop": "B3F2EC8E42FA3184",
+        "stop_name_tc": "峻瀅 日出康城"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "29",
+        "stop": "2307DECBF51E9D7F",
+        "stop_name_tc": "日出康城領凱"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "30",
+        "stop": "13B87ED5725EE00D",
+        "stop_name_tc": "大赤沙消防局"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "31",
+        "stop": "4A195F954ACD67C5",
+        "stop_name_tc": "駿日街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "32",
+        "stop": "27EF80951F8ED49E",
+        "stop_name_tc": "將軍澳工業邨巴士總站"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "79842A7E2FC0844F",
+        "stop_name_tc": "長宏巴士總站"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "FF5CF18C5510B901",
+        "stop_name_tc": "長亨邨商場"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "7E50BA0974C3B983",
+        "stop_name_tc": "長亨邨"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "28725EBEC5C8EC40",
+        "stop_name_tc": "青衣轉車站 - 長安總站"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "4E870B220826BEE0",
+        "stop_name_tc": "楓樹窩體育館"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "6",
+        "stop": "5AD2A4D21C226335",
+        "stop_name_tc": "青衣邨宜業樓"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "7",
+        "stop": "A454170B2B59B587",
+        "stop_name_tc": "綠悠雅苑"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "8",
+        "stop": "5BDACC01F1655F27",
+        "stop_name_tc": "翠怡花園"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "9",
+        "stop": "21A1859E80CD542A",
+        "stop_name_tc": "青衣工業中心"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "10",
+        "stop": "416B7606A9A5FEEB",
+        "stop_name_tc": "啟隧轉車站 - 啟成街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "11",
+        "stop": "327E4BC13954EA86",
+        "stop_name_tc": "臨華街遊樂場"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "12",
+        "stop": "81C6D8E74259157E",
+        "stop_name_tc": "常怡道 MEGABOX"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "13",
+        "stop": "5D8FCEF2915882FD",
+        "stop_name_tc": "觀塘順業街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "14",
+        "stop": "C2605DED84199B84",
+        "stop_name_tc": "觀塘勵業街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "15",
+        "stop": "BF8E440F5584D39D",
+        "stop_name_tc": "觀塘巧明街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "16",
+        "stop": "8A928A173E67CD96",
+        "stop_name_tc": "觀塘駿業街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "17",
+        "stop": "97D1981DE7ECBCE7",
+        "stop_name_tc": "將軍澳隧道轉車站"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "18",
+        "stop": "DF7F22DF4F8A9D11",
+        "stop_name_tc": "景林邨景榕樓"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "19",
+        "stop": "7613538D58A9C452",
+        "stop_name_tc": "厚德邨"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "20",
+        "stop": "F9853D9712072CCB",
+        "stop_name_tc": "坑口(北)(將軍澳醫院)"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "21",
+        "stop": "D32019CB6290C2EF",
+        "stop_name_tc": "煜明苑"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "22",
+        "stop": "4E7C1C7F6D191BCB",
+        "stop_name_tc": "蓬萊路"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "23",
+        "stop": "815BC43527FD9247",
+        "stop_name_tc": "百勝角"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "24",
+        "stop": "B3F2EC8E42FA3184",
+        "stop_name_tc": "峻瀅 日出康城"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "25",
+        "stop": "2307DECBF51E9D7F",
+        "stop_name_tc": "日出康城領凱"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "26",
+        "stop": "13B87ED5725EE00D",
+        "stop_name_tc": "大赤沙消防局"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "27",
+        "stop": "4A195F954ACD67C5",
+        "stop_name_tc": "駿日街"
+    },
+    {
+        "route": "49E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "28",
+        "stop": "27EF80951F8ED49E",
+        "stop_name_tc": "將軍澳工業邨巴士總站"
     },
     {
         "route": "49M",
@@ -286993,6 +287857,206 @@
     },
     {
         "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "0D8135B0D81F29A1",
+        "stop_name_tc": "油塘巴士總站"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "73E85E88E124EF2C",
+        "stop_name_tc": "聖安當女書院"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "2EF9764BE18FC290",
+        "stop_name_tc": "藍田站"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "F1A90CEE2B8C40CC",
+        "stop_name_tc": "觀塘法院"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "84B384771F1CE484",
+        "stop_name_tc": "觀塘駿業里"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "6",
+        "stop": "671775E6AF279B42",
+        "stop_name_tc": "觀塘轉車站 - 創紀之城"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "7",
+        "stop": "D39533060940818A",
+        "stop_name_tc": "觀塘勵業街"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "8",
+        "stop": "14894C859FDFE8C3",
+        "stop_name_tc": "觀塘海濱花園"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "9",
+        "stop": "8CCC6A9A25E82BCF",
+        "stop_name_tc": "德福花園 (偉業街)"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "10",
+        "stop": "29ED2073D6C52B5A",
+        "stop_name_tc": "香港輔助警察隊總部"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "11",
+        "stop": "F90ED764C7A95649",
+        "stop_name_tc": "啟隧轉車站 - 宏展街"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "12",
+        "stop": "6DF1AF2871D4B7D9",
+        "stop_name_tc": "長青邨青桃樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "13",
+        "stop": "2FAF68030407DC8F",
+        "stop_name_tc": "青富苑"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "14",
+        "stop": "196A1E44C305C174",
+        "stop_name_tc": "美景花園"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "15",
+        "stop": "BDE0F1679E1C8ABF",
+        "stop_name_tc": "長青巴士總站"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "16",
+        "stop": "13458794A52910B0",
+        "stop_name_tc": "青盛苑"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "17",
+        "stop": "67DFAB691BECE339",
+        "stop_name_tc": "長康邨康順樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "18",
+        "stop": "6D016EBFA090D535",
+        "stop_name_tc": "職安健學院"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "19",
+        "stop": "04D3244DD2B38746",
+        "stop_name_tc": "長康邨康富樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "20",
+        "stop": "59B81980AC8F7878",
+        "stop_name_tc": "青衣警署"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "21",
+        "stop": "4236C502F947A6DF",
+        "stop_name_tc": "綠悠雅苑"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "22",
+        "stop": "C78F66DF6FA871B6",
+        "stop_name_tc": "青衣邨宜業樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "23",
+        "stop": "8D7CB6C3D48258D6",
+        "stop_name_tc": "楓樹窩體育館"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "24",
+        "stop": "A2BE47AFF20CD4F6",
+        "stop_name_tc": "曉峰園"
+    },
+    {
+        "route": "X42C",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "25",
+        "stop": "A453A24D622091F0",
+        "stop_name_tc": "長亨巴士總站"
+    },
+    {
+        "route": "X42C",
         "bound": "O",
         "service_type": "1",
         "seq": "1",
@@ -287692,6 +288756,214 @@
         "bound": "O",
         "service_type": "5",
         "seq": "32",
+        "stop": "0D8135B0D81F29A1",
+        "stop_name_tc": "油塘巴士總站"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "1",
+        "stop": "A453A24D622091F0",
+        "stop_name_tc": "長亨巴士總站"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "2",
+        "stop": "7E50BA0974C3B983",
+        "stop_name_tc": "長亨邨"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "3",
+        "stop": "4E870B220826BEE0",
+        "stop_name_tc": "楓樹窩體育館"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "4",
+        "stop": "5AD2A4D21C226335",
+        "stop_name_tc": "青衣邨宜業樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "5",
+        "stop": "A454170B2B59B587",
+        "stop_name_tc": "綠悠雅苑"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "6",
+        "stop": "D6E7412666B1175B",
+        "stop_name_tc": "翠怡花園"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "7",
+        "stop": "AB87BD2749FFEACA",
+        "stop_name_tc": "長青邨青梅樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "8",
+        "stop": "43398296F1D1BD48",
+        "stop_name_tc": "長康邨康富樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "9",
+        "stop": "67F3E54FF145BA65",
+        "stop_name_tc": "長康邨康豐樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "10",
+        "stop": "F93448A5F1168FB1",
+        "stop_name_tc": "長康邨康祥樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "11",
+        "stop": "3A9EE9221AB3E27C",
+        "stop_name_tc": "青盛苑"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "12",
+        "stop": "3406C1A9DA760403",
+        "stop_name_tc": "長青巴士總站"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "13",
+        "stop": "6E24D2D895228AC3",
+        "stop_name_tc": "長青邨青槐樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "14",
+        "stop": "07F45B3B36DFDDAE",
+        "stop_name_tc": "青富苑"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "15",
+        "stop": "B085DDE8E381E370",
+        "stop_name_tc": "長青邨青桃樓"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "16",
+        "stop": "416B7606A9A5FEEB",
+        "stop_name_tc": "啟隧轉車站 - 啟成街"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "17",
+        "stop": "C4AF473A49643363",
+        "stop_name_tc": "香港輔助警察隊總部"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "18",
+        "stop": "24F193A5BC2D7636",
+        "stop_name_tc": "德褔花園"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "19",
+        "stop": "5D8FCEF2915882FD",
+        "stop_name_tc": "觀塘順業街"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "20",
+        "stop": "C2605DED84199B84",
+        "stop_name_tc": "觀塘勵業街"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "21",
+        "stop": "38B86AC474D1060D",
+        "stop_name_tc": "創紀之城"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "22",
+        "stop": "EB177E95B39626AE",
+        "stop_name_tc": "觀塘轉車站-觀塘市中心"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "23",
+        "stop": "5AAC6A858427D04E",
+        "stop_name_tc": "觀塘游泳池"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "24",
+        "stop": "7459D3AB11AFD6B5",
+        "stop_name_tc": "藍田站"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "25",
+        "stop": "9C839C3824F47A6A",
+        "stop_name_tc": "聖安當女書院"
+    },
+    {
+        "route": "X42C",
+        "bound": "O",
+        "service_type": "6",
+        "seq": "26",
         "stop": "0D8135B0D81F29A1",
         "stop_name_tc": "油塘巴士總站"
     },
