@@ -23152,6 +23152,14 @@
         "long": "114.133641"
     },
     {
+        "stop": "6BD4CDD2F4FAC10B",
+        "name_en": "KWU TUNG NORTH BUS TERMINUS",
+        "name_tc": "古洞北巴士總站",
+        "name_sc": "古洞北巴士总站",
+        "lat": "22.505908",
+        "long": "114.096924"
+    },
+    {
         "stop": "6BD93B827893E41E",
         "name_en": "KAM LUNG COURT",
         "name_tc": "錦龍苑",
@@ -45822,14 +45830,6 @@
         "name_sc": "马鞍山运动场",
         "lat": "22.421873",
         "long": "114.228903"
-    },
-    {
-        "stop": "D97A36CE8D65B198",
-        "name_en": "TAI PING BUS TERMINUS, NORTH DISTRICT HOSPITAL",
-        "name_tc": "太平總站-北區醫院",
-        "name_sc": "太平总站-北区医院",
-        "lat": "22.497528",
-        "long": "114.125221"
     },
     {
         "stop": "D9803113E5547E6A",

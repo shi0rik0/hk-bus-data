@@ -129140,14 +129140,38 @@
         "bound": "I",
         "service_type": "1",
         "seq": "15",
-        "stop": "B568727F49CD11A3",
-        "stop_name_tc": "啟隧轉車站-啟福道"
+        "stop": "A21BEB6F4E6D43E6",
+        "stop_name_tc": "九龍灣常悅道 MEGABOX"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "16",
+        "stop": "1E71CBFE8560B0EF",
+        "stop_name_tc": "九龍灣臨華街"
+    },
+    {
+        "route": "49",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "17",
+        "stop": "29ED2073D6C52B5A",
+        "stop_name_tc": "香港輔助警察隊總部"
+    },
+    {
+        "route": "49",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "18",
+        "stop": "F90ED764C7A95649",
+        "stop_name_tc": "啟隧轉車站 - 宏展街"
+    },
+    {
+        "route": "49",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "19",
         "stop": "190F209646059000",
         "stop_name_tc": "九龍佑寧堂"
     },
@@ -129155,7 +129179,7 @@
         "route": "49",
         "bound": "I",
         "service_type": "1",
-        "seq": "17",
+        "seq": "20",
         "stop": "F053C0080D5D5B62",
         "stop_name_tc": "白加士街 廟街夜市"
     },
@@ -129163,7 +129187,7 @@
         "route": "49",
         "bound": "I",
         "service_type": "1",
-        "seq": "18",
+        "seq": "21",
         "stop": "076E1E9D5874C41D",
         "stop_name_tc": "佐敦炮台街"
     },
@@ -129171,7 +129195,7 @@
         "route": "49",
         "bound": "I",
         "service_type": "1",
-        "seq": "19",
+        "seq": "22",
         "stop": "7B4FD0F182DCC294",
         "stop_name_tc": "佐敦道,高鐵站"
     },
@@ -129179,121 +129203,89 @@
         "route": "49",
         "bound": "I",
         "service_type": "1",
-        "seq": "20",
-        "stop": "F9F4E00007242BED",
-        "stop_name_tc": "青衣轉車站 - 長安總站"
-    },
-    {
-        "route": "49",
-        "bound": "I",
-        "service_type": "1",
-        "seq": "21",
-        "stop": "CA1C0FB0345F9675",
-        "stop_name_tc": "長亨邨"
-    },
-    {
-        "route": "49",
-        "bound": "I",
-        "service_type": "1",
-        "seq": "22",
-        "stop": "A2BE47AFF20CD4F6",
-        "stop_name_tc": "曉峰園"
-    },
-    {
-        "route": "49",
-        "bound": "I",
-        "service_type": "1",
         "seq": "23",
-        "stop": "CC6B75E6D60B4C57",
-        "stop_name_tc": "長亨邨停車場"
+        "stop": "6DF1AF2871D4B7D9",
+        "stop_name_tc": "長青邨青桃樓"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "24",
-        "stop": "79842A7E2FC0844F",
-        "stop_name_tc": "長宏巴士總站"
+        "stop": "5B5107DB7CE969DE",
+        "stop_name_tc": "青富商場"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "25",
-        "stop": "4E870B220826BEE0",
-        "stop_name_tc": "楓樹窩體育館"
+        "stop": "2FAF68030407DC8F",
+        "stop_name_tc": "青富苑"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "26",
-        "stop": "5AD2A4D21C226335",
-        "stop_name_tc": "青衣邨宜業樓"
+        "stop": "196A1E44C305C174",
+        "stop_name_tc": "美景花園"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "27",
-        "stop": "A454170B2B59B587",
-        "stop_name_tc": "綠悠雅苑"
+        "stop": "BDE0F1679E1C8ABF",
+        "stop_name_tc": "長青巴士總站"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "28",
-        "stop": "5BDACC01F1655F27",
-        "stop_name_tc": "翠怡花園"
+        "stop": "13458794A52910B0",
+        "stop_name_tc": "青盛苑"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "29",
-        "stop": "7E97DE06FCADF324",
-        "stop_name_tc": "長青邨青梅樓"
+        "stop": "67DFAB691BECE339",
+        "stop_name_tc": "長康邨康順樓"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "30",
-        "stop": "43398296F1D1BD48",
-        "stop_name_tc": "長康邨康富樓"
+        "stop": "6D016EBFA090D535",
+        "stop_name_tc": "職安健學院"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "31",
-        "stop": "65D1B50CC2E45985",
-        "stop_name_tc": "長康邨康盛樓"
+        "stop": "04D3244DD2B38746",
+        "stop_name_tc": "長康邨康富樓"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "32",
-        "stop": "67F3E54FF145BA65",
-        "stop_name_tc": "長康邨康豐樓"
+        "stop": "59B81980AC8F7878",
+        "stop_name_tc": "青衣警署"
     },
     {
         "route": "49",
         "bound": "I",
         "service_type": "1",
         "seq": "33",
-        "stop": "F93448A5F1168FB1",
-        "stop_name_tc": "長康邨康祥樓"
-    },
-    {
-        "route": "49",
-        "bound": "I",
-        "service_type": "1",
-        "seq": "34",
-        "stop": "DFB7FD5832A4BA4E",
-        "stop_name_tc": "青盛苑"
+        "stop": "C5074D083891BB43",
+        "stop_name_tc": "青衣碼頭總站"
     },
     {
         "route": "49",
@@ -181164,14 +181156,22 @@
         "bound": "O",
         "service_type": "1",
         "seq": "5",
-        "stop": "A5CCD492A487E458",
-        "stop_name_tc": null
+        "stop": "990E5EA9ABBE439D",
+        "stop_name_tc": "古洞北巴士總站"
     },
     {
         "route": "76A",
         "bound": "O",
         "service_type": "1",
         "seq": "6",
+        "stop": "1E2DFBC0B93C9D2A",
+        "stop_name_tc": "鄉梓路"
+    },
+    {
+        "route": "76A",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "7",
         "stop": "D876A83244ECB838",
         "stop_name_tc": "上水轉車站 - 上水站"
     },
@@ -182284,14 +182284,38 @@
         "bound": "I",
         "service_type": "1",
         "seq": "1",
-        "stop": "D97A36CE8D65B198",
-        "stop_name_tc": "太平總站-北區醫院"
+        "stop": "6BD4CDD2F4FAC10B",
+        "stop_name_tc": "古洞北巴士總站"
     },
     {
         "route": "77",
         "bound": "I",
         "service_type": "1",
         "seq": "2",
+        "stop": "1E2DFBC0B93C9D2A",
+        "stop_name_tc": "鄉梓路"
+    },
+    {
+        "route": "77",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "807FF45E7E451237",
+        "stop_name_tc": "丙崗"
+    },
+    {
+        "route": "77",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "1BA6858FEF337645",
+        "stop_name_tc": "北區醫院"
+    },
+    {
+        "route": "77",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "5",
         "stop": "396DD38F2E41E117",
         "stop_name_tc": "上水官立中學"
     },
@@ -182299,7 +182323,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "3",
+        "seq": "6",
         "stop": "98EBAB9468C80DD2",
         "stop_name_tc": "欣翠花園"
     },
@@ -182307,7 +182331,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "4",
+        "seq": "7",
         "stop": "CA1317F5A0B8A8B2",
         "stop_name_tc": "嘉盛苑"
     },
@@ -182315,7 +182339,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "5",
+        "seq": "8",
         "stop": "AFD29CB1A4F71AB9",
         "stop_name_tc": "基新中學"
     },
@@ -182323,7 +182347,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "6",
+        "seq": "9",
         "stop": "65ECD19EFD09FB74",
         "stop_name_tc": "粉嶺站轉車站 - 粉嶺站"
     },
@@ -182331,7 +182355,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "7",
+        "seq": "10",
         "stop": "D67917549F3DC8A3",
         "stop_name_tc": "景盛苑"
     },
@@ -182339,7 +182363,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "8",
+        "seq": "11",
         "stop": "6633B4885C8A3EE7",
         "stop_name_tc": "華心邨"
     },
@@ -182347,7 +182371,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "9",
+        "seq": "12",
         "stop": "0F3FA9B7D07A91F3",
         "stop_name_tc": "塘坑"
     },
@@ -182355,7 +182379,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "10",
+        "seq": "13",
         "stop": "C837C3C549793472",
         "stop_name_tc": "粉嶺中心"
     },
@@ -182363,7 +182387,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "11",
+        "seq": "14",
         "stop": "2AC85D87661D5AF6",
         "stop_name_tc": "粉嶺站轉車站-粉嶺名都"
     },
@@ -182371,7 +182395,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "12",
+        "seq": "15",
         "stop": "53BB93AAB2D45F3B",
         "stop_name_tc": "聯和墟球場"
     },
@@ -182379,7 +182403,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "13",
+        "seq": "16",
         "stop": "6C2DBC45160AA4BF",
         "stop_name_tc": "逸峯"
     },
@@ -182387,7 +182411,7 @@
         "route": "77",
         "bound": "I",
         "service_type": "1",
-        "seq": "14",
+        "seq": "17",
         "stop": "A278B33099733DB5",
         "stop_name_tc": "鳳凰嶺邨"
     },
@@ -182508,8 +182532,32 @@
         "bound": "O",
         "service_type": "1",
         "seq": "15",
-        "stop": "E86A26B1A389C290",
-        "stop_name_tc": "太平總站-北區醫院"
+        "stop": "CF94083CB24CF4E5",
+        "stop_name_tc": "祥龍圍邨"
+    },
+    {
+        "route": "77",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "16",
+        "stop": "2D02F33C17E779B9",
+        "stop_name_tc": "丙崗"
+    },
+    {
+        "route": "77",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "17",
+        "stop": "55E8DA01E30C4C44",
+        "stop_name_tc": "鄉梓路"
+    },
+    {
+        "route": "77",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "18",
+        "stop": "6BD4CDD2F4FAC10B",
+        "stop_name_tc": "古洞北巴士總站"
     },
     {
         "route": "77K",
