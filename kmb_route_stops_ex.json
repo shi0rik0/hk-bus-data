@@ -66649,6 +66649,94 @@
     },
     {
         "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "1",
+        "stop": "E86A26B1A389C290",
+        "stop_name_tc": "太平總站-北區醫院"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "2",
+        "stop": "CF94083CB24CF4E5",
+        "stop_name_tc": "祥龍圍邨"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "3",
+        "stop": "4A76CDB32FA69BC6",
+        "stop_name_tc": "御皇庭"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "4",
+        "stop": "583E102838FA4D0A",
+        "stop_name_tc": "清河邨總站"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "5",
+        "stop": "6F11F73C749338DB",
+        "stop_name_tc": "御景峰"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "6",
+        "stop": "57E8A522E2C638FD",
+        "stop_name_tc": "上水轉車站 - 上水站"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "7",
+        "stop": "F118B7D39DA9A9C3",
+        "stop_name_tc": "上水新成路"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "8",
+        "stop": "945D74B7F76C0FAD",
+        "stop_name_tc": "龍琛路體育館"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "9",
+        "stop": "DF0C4F9561000773",
+        "stop_name_tc": "天平邨總站"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "10",
+        "stop": "11B894BF379B1BFC",
+        "stop_name_tc": "鳳南路"
+    },
+    {
+        "route": "270",
+        "bound": "I",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "DE9F24A5FF5A89E9",
+        "stop_name_tc": "翠麗花園"
+    },
+    {
+        "route": "270",
         "bound": "O",
         "service_type": "1",
         "seq": "1",
@@ -66668,46 +66756,6 @@
         "bound": "O",
         "service_type": "1",
         "seq": "3",
-        "stop": "EE775A73D626A46E",
-        "stop_name_tc": "天平邨天怡樓"
-    },
-    {
-        "route": "270",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "4",
-        "stop": "D417A444017171C6",
-        "stop_name_tc": "龍豐花園"
-    },
-    {
-        "route": "270",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "5",
-        "stop": "57E8A522E2C638FD",
-        "stop_name_tc": "上水轉車站 - 上水站"
-    },
-    {
-        "route": "270",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "6",
-        "stop": "9170FC8FFFD12204",
-        "stop_name_tc": "上水新成路"
-    },
-    {
-        "route": "270",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "7",
-        "stop": "D2C1DACCC74B69C5",
-        "stop_name_tc": "龍琛路體育館"
-    },
-    {
-        "route": "270",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "8",
         "stop": "EBE1766B508217AF",
         "stop_name_tc": "天平邨總站"
     },
@@ -66715,57 +66763,105 @@
         "route": "270",
         "bound": "O",
         "service_type": "1",
-        "seq": "9",
-        "stop": "4594DE819A18CA80",
+        "seq": "4",
+        "stop": "EE775A73D626A46E",
         "stop_name_tc": "天平邨天怡樓"
     },
     {
         "route": "270",
         "bound": "O",
         "service_type": "1",
-        "seq": "10",
-        "stop": "64ECC536B1725CBE",
+        "seq": "5",
+        "stop": "D417A444017171C6",
         "stop_name_tc": "龍豐花園"
     },
     {
         "route": "270",
         "bound": "O",
         "service_type": "1",
-        "seq": "11",
-        "stop": "D876A83244ECB838",
+        "seq": "6",
+        "stop": "9CA76C3AEAB52DC2",
         "stop_name_tc": "上水轉車站 - 上水站"
     },
     {
         "route": "270",
         "bound": "O",
         "service_type": "1",
-        "seq": "12",
-        "stop": "F118B7D39DA9A9C3",
-        "stop_name_tc": "上水新成路"
+        "seq": "7",
+        "stop": "F19EA5A24A38C94C",
+        "stop_name_tc": "掃管埔村"
     },
     {
         "route": "270",
         "bound": "O",
         "service_type": "1",
-        "seq": "13",
-        "stop": "945D74B7F76C0FAD",
-        "stop_name_tc": "龍琛路體育館"
+        "seq": "8",
+        "stop": "42B28B8C4C1227A3",
+        "stop_name_tc": "清河邨總站"
     },
     {
         "route": "270",
         "bound": "O",
         "service_type": "1",
-        "seq": "14",
-        "stop": "11B894BF379B1BFC",
-        "stop_name_tc": "鳳南路"
+        "seq": "9",
+        "stop": "9CD9BFAE2BC91336",
+        "stop_name_tc": "曾梅千禧學校"
     },
     {
         "route": "270",
         "bound": "O",
         "service_type": "1",
-        "seq": "15",
+        "seq": "10",
+        "stop": "1BA6858FEF337645",
+        "stop_name_tc": "北區醫院"
+    },
+    {
+        "route": "270",
+        "bound": "O",
+        "service_type": "1",
+        "seq": "11",
+        "stop": "E86A26B1A389C290",
+        "stop_name_tc": "太平總站-北區醫院"
+    },
+    {
+        "route": "270",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "1",
         "stop": "DE9F24A5FF5A89E9",
         "stop_name_tc": "翠麗花園"
+    },
+    {
+        "route": "270",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "1A900DC34DE206FD",
+        "stop_name_tc": "建造業訓練中心"
+    },
+    {
+        "route": "270",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "EE775A73D626A46E",
+        "stop_name_tc": "天平邨天怡樓"
+    },
+    {
+        "route": "270",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "D417A444017171C6",
+        "stop_name_tc": "龍豐花園"
+    },
+    {
+        "route": "270",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "9CA76C3AEAB52DC2",
+        "stop_name_tc": "上水轉車站 - 上水站"
     },
     {
         "route": "270A",
@@ -74977,48 +75073,32 @@
     },
     {
         "route": "273B",
-        "bound": "O",
+        "bound": "I",
         "service_type": "1",
         "seq": "1",
-        "stop": "583E102838FA4D0A",
-        "stop_name_tc": "清河邨總站"
-    },
-    {
-        "route": "273B",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "2",
-        "stop": "6F11F73C749338DB",
-        "stop_name_tc": "御景峰"
-    },
-    {
-        "route": "273B",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "3",
         "stop": "9CA76C3AEAB52DC2",
         "stop_name_tc": "上水轉車站 - 上水站"
     },
     {
         "route": "273B",
-        "bound": "O",
+        "bound": "I",
         "service_type": "1",
-        "seq": "4",
+        "seq": "2",
         "stop": "F19EA5A24A38C94C",
         "stop_name_tc": "掃管埔村"
     },
     {
         "route": "273B",
-        "bound": "O",
+        "bound": "I",
         "service_type": "1",
-        "seq": "5",
+        "seq": "3",
         "stop": "583E102838FA4D0A",
         "stop_name_tc": "清河邨總站"
     },
     {
         "route": "273B",
         "bound": "O",
-        "service_type": "2",
+        "service_type": "1",
         "seq": "1",
         "stop": "583E102838FA4D0A",
         "stop_name_tc": "清河邨總站"
@@ -75026,7 +75106,7 @@
     {
         "route": "273B",
         "bound": "O",
-        "service_type": "2",
+        "service_type": "1",
         "seq": "2",
         "stop": "6F11F73C749338DB",
         "stop_name_tc": "御景峰"
@@ -75034,7 +75114,7 @@
     {
         "route": "273B",
         "bound": "O",
-        "service_type": "2",
+        "service_type": "1",
         "seq": "3",
         "stop": "9CA76C3AEAB52DC2",
         "stop_name_tc": "上水轉車站 - 上水站"
@@ -191485,7 +191565,7 @@
         "service_type": "1",
         "seq": "19",
         "stop": "860026BE357B5462",
-        "stop_name_tc": "聖羅撒書院"
+        "stop_name_tc": "威爾斯醫院主樓"
     },
     {
         "route": "82K",
@@ -205725,7 +205805,7 @@
         "service_type": "1",
         "seq": "3",
         "stop": "860026BE357B5462",
-        "stop_name_tc": "聖羅撒書院"
+        "stop_name_tc": "威爾斯醫院主樓"
     },
     {
         "route": "89S",
@@ -264501,7 +264581,7 @@
         "service_type": "1",
         "seq": "20",
         "stop": "860026BE357B5462",
-        "stop_name_tc": "聖羅撒書院"
+        "stop_name_tc": "威爾斯醫院主樓"
     },
     {
         "route": "N283",
@@ -288916,14 +288996,6 @@
         "bound": "O",
         "service_type": "6",
         "seq": "14",
-        "stop": "07F45B3B36DFDDAE",
-        "stop_name_tc": "青富苑"
-    },
-    {
-        "route": "X42C",
-        "bound": "O",
-        "service_type": "6",
-        "seq": "15",
         "stop": "B085DDE8E381E370",
         "stop_name_tc": "長青邨青桃樓"
     },
@@ -288931,7 +289003,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "16",
+        "seq": "15",
         "stop": "416B7606A9A5FEEB",
         "stop_name_tc": "啟隧轉車站 - 啟成街"
     },
@@ -288939,7 +289011,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "17",
+        "seq": "16",
         "stop": "C4AF473A49643363",
         "stop_name_tc": "香港輔助警察隊總部"
     },
@@ -288947,7 +289019,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "18",
+        "seq": "17",
         "stop": "24F193A5BC2D7636",
         "stop_name_tc": "德褔花園"
     },
@@ -288955,7 +289027,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "19",
+        "seq": "18",
         "stop": "5D8FCEF2915882FD",
         "stop_name_tc": "觀塘順業街"
     },
@@ -288963,7 +289035,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "20",
+        "seq": "19",
         "stop": "C2605DED84199B84",
         "stop_name_tc": "觀塘勵業街"
     },
@@ -288971,7 +289043,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "21",
+        "seq": "20",
         "stop": "38B86AC474D1060D",
         "stop_name_tc": "創紀之城"
     },
@@ -288979,7 +289051,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "22",
+        "seq": "21",
         "stop": "EB177E95B39626AE",
         "stop_name_tc": "觀塘轉車站-觀塘市中心"
     },
@@ -288987,7 +289059,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "23",
+        "seq": "22",
         "stop": "5AAC6A858427D04E",
         "stop_name_tc": "觀塘游泳池"
     },
@@ -288995,7 +289067,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "24",
+        "seq": "23",
         "stop": "7459D3AB11AFD6B5",
         "stop_name_tc": "藍田站"
     },
@@ -289003,7 +289075,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "25",
+        "seq": "24",
         "stop": "9C839C3824F47A6A",
         "stop_name_tc": "聖安當女書院"
     },
@@ -289011,7 +289083,7 @@
         "route": "X42C",
         "bound": "O",
         "service_type": "6",
-        "seq": "26",
+        "seq": "25",
         "stop": "0D8135B0D81F29A1",
         "stop_name_tc": "油塘巴士總站"
     },

@@ -15032,14 +15032,6 @@
         "long": "114.241791"
     },
     {
-        "stop": "4594DE819A18CA80",
-        "name_en": "TIN YEE HOUSE TIN PING ESTATE",
-        "name_tc": "天平邨天怡樓",
-        "name_sc": "天平邨天怡楼",
-        "lat": "22.505236",
-        "long": "114.131505"
-    },
-    {
         "stop": "459BE083B86A8337",
         "name_en": "CHI LOK FA YUEN",
         "name_tc": "置樂花園",
@@ -21622,14 +21614,6 @@
         "name_sc": "劳资审裁处",
         "lat": "22.308172",
         "long": "114.172572"
-    },
-    {
-        "stop": "64ECC536B1725CBE",
-        "name_en": "LUNG FUNG GARDEN",
-        "name_tc": "龍豐花園",
-        "name_sc": "龙丰花园",
-        "lat": "22.503073",
-        "long": "114.129594"
     },
     {
         "stop": "64FBF17E3209D217",
@@ -28449,9 +28433,9 @@
     },
     {
         "stop": "860026BE357B5462",
-        "name_en": "ST. ROSE OF LIMA'S COLLEGE",
-        "name_tc": "聖羅撒書院",
-        "name_sc": "圣罗撒书院",
+        "name_en": "Main Clinical Block, Prince of Walse Hospital",
+        "name_tc": "威爾斯醫院主樓",
+        "name_sc": "威尔斯医院主楼",
         "lat": "22.381216",
         "long": "114.202641"
     },
