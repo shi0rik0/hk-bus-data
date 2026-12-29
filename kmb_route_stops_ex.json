@@ -150325,7 +150325,7 @@
         "service_type": "1",
         "seq": "1",
         "stop": "BF8EAED2AF086669",
-        "stop_name_tc": "屯門公路轉車站"
+        "stop_name_tc": "屯門公路轉車站 (屯門方向)"
     },
     {
         "route": "63",
@@ -150365,7 +150365,7 @@
         "service_type": "2",
         "seq": "1",
         "stop": "BF8EAED2AF086669",
-        "stop_name_tc": "屯門公路轉車站"
+        "stop_name_tc": "屯門公路轉車站 (屯門方向)"
     },
     {
         "route": "63",
@@ -150517,7 +150517,7 @@
         "service_type": "1",
         "seq": "6",
         "stop": "BF8EAED2AF086669",
-        "stop_name_tc": "屯門公路轉車站"
+        "stop_name_tc": "屯門公路轉車站 (屯門方向)"
     },
     {
         "route": "63",
@@ -150653,7 +150653,7 @@
         "service_type": "2",
         "seq": "17",
         "stop": "BF8EAED2AF086669",
-        "stop_name_tc": "屯門公路轉車站"
+        "stop_name_tc": "屯門公路轉車站 (屯門方向)"
     },
     {
         "route": "63R",
@@ -160878,38 +160878,6 @@
         "seq": "9",
         "stop": "E62FE9EC6A0D8E35",
         "stop_name_tc": "元朗（西）總站"
-    },
-    {
-        "route": "68R",
-        "bound": "I",
-        "service_type": "1",
-        "seq": "1",
-        "stop": "DC81D1176824125F",
-        "stop_name_tc": "大棠"
-    },
-    {
-        "route": "68R",
-        "bound": "I",
-        "service_type": "1",
-        "seq": "2",
-        "stop": "65B07713A0DDFF22",
-        "stop_name_tc": "元朗 形點"
-    },
-    {
-        "route": "68R",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "1",
-        "stop": "65B07713A0DDFF22",
-        "stop_name_tc": "元朗 形點"
-    },
-    {
-        "route": "68R",
-        "bound": "O",
-        "service_type": "1",
-        "seq": "2",
-        "stop": "DC81D1176824125F",
-        "stop_name_tc": "大棠"
     },
     {
         "route": "68X",
@@ -280721,6 +280689,46 @@
     },
     {
         "route": "PB1",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "F02A1646BD4FC0E2",
+        "stop_name_tc": "彩蒲苑彩碧閣"
+    },
+    {
+        "route": "PB1",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "2B011CC82C51D518",
+        "stop_name_tc": "運頭塘邨"
+    },
+    {
+        "route": "PB1",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "B1882202E2B36620",
+        "stop_name_tc": "白石角(科研路)"
+    },
+    {
+        "route": "PB1",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "8C90768E30E981C6",
+        "stop_name_tc": "沙田大會堂"
+    },
+    {
+        "route": "PB1",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "8B9E121BB71771F4",
+        "stop_name_tc": "西沙 GO PARK"
+    },
+    {
+        "route": "PB1",
         "bound": "O",
         "service_type": "1",
         "seq": "1",
@@ -280772,6 +280780,46 @@
         "bound": "O",
         "service_type": "1",
         "seq": "7",
+        "stop": "F02A1646BD4FC0E2",
+        "stop_name_tc": "彩蒲苑彩碧閣"
+    },
+    {
+        "route": "PB1",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "8B9E121BB71771F4",
+        "stop_name_tc": "西沙 GO PARK"
+    },
+    {
+        "route": "PB1",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "8C90768E30E981C6",
+        "stop_name_tc": "沙田大會堂"
+    },
+    {
+        "route": "PB1",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "B1882202E2B36620",
+        "stop_name_tc": "白石角(科研路)"
+    },
+    {
+        "route": "PB1",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "2B011CC82C51D518",
+        "stop_name_tc": "運頭塘邨"
+    },
+    {
+        "route": "PB1",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "5",
         "stop": "F02A1646BD4FC0E2",
         "stop_name_tc": "彩蒲苑彩碧閣"
     },
@@ -280833,6 +280881,54 @@
     },
     {
         "route": "PB2",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "029C4172D953DAF5",
+        "stop_name_tc": "啟德(沐元街)"
+    },
+    {
+        "route": "PB2",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "E7E757D7EF91AEC6",
+        "stop_name_tc": "觀塘The ANGLE"
+    },
+    {
+        "route": "PB2",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "8C26363C85EF7405",
+        "stop_name_tc": "九龍東帝苑酒店"
+    },
+    {
+        "route": "PB2",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "06CC6423AA236B72",
+        "stop_name_tc": "PopWalk 天晉滙"
+    },
+    {
+        "route": "PB2",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "064B06C60E5EE126",
+        "stop_name_tc": "美裕街"
+    },
+    {
+        "route": "PB2",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "6",
+        "stop": "8B9E121BB71771F4",
+        "stop_name_tc": "西沙 GO PARK"
+    },
+    {
+        "route": "PB2",
         "bound": "O",
         "service_type": "1",
         "seq": "1",
@@ -280888,6 +280984,54 @@
         "stop_name_tc": "香港故宮文化博物館"
     },
     {
+        "route": "PB2",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "8B9E121BB71771F4",
+        "stop_name_tc": "西沙 GO PARK"
+    },
+    {
+        "route": "PB2",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "064B06C60E5EE126",
+        "stop_name_tc": "美裕街"
+    },
+    {
+        "route": "PB2",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "06CC6423AA236B72",
+        "stop_name_tc": "PopWalk 天晉滙"
+    },
+    {
+        "route": "PB2",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "8C26363C85EF7405",
+        "stop_name_tc": "九龍東帝苑酒店"
+    },
+    {
+        "route": "PB2",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "E7E757D7EF91AEC6",
+        "stop_name_tc": "觀塘The ANGLE"
+    },
+    {
+        "route": "PB2",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "6",
+        "stop": "029C4172D953DAF5",
+        "stop_name_tc": "啟德(沐元街)"
+    },
+    {
         "route": "PB3",
         "bound": "I",
         "service_type": "1",
@@ -280939,6 +281083,62 @@
         "route": "PB3",
         "bound": "I",
         "service_type": "1",
+        "seq": "7",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PB3",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "788EE9A16DCF784E",
+        "stop_name_tc": "太古城(康怡廣埸)"
+    },
+    {
+        "route": "PB3",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "910D55DA18BCCE2E",
+        "stop_name_tc": "民新街"
+    },
+    {
+        "route": "PB3",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "90C2A33012A6F44E",
+        "stop_name_tc": "香港維港凱悅尚萃酒店"
+    },
+    {
+        "route": "PB3",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "E33098F43CF205B8",
+        "stop_name_tc": "中環龍和道"
+    },
+    {
+        "route": "PB3",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "232DC1B2BE92C86F",
+        "stop_name_tc": "灣仔海濱"
+    },
+    {
+        "route": "PB3",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "6",
+        "stop": "D3BE07119A817573",
+        "stop_name_tc": "正街(西行)"
+    },
+    {
+        "route": "PB3",
+        "bound": "I",
+        "service_type": "2",
         "seq": "7",
         "stop": "F050648C108571ED",
         "stop_name_tc": "香港故宮文化博物館"
@@ -281000,6 +281200,62 @@
         "stop_name_tc": "太古城(康怡廣埸)"
     },
     {
+        "route": "PB3",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PB3",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "A96AF6278C46DB54",
+        "stop_name_tc": "正街"
+    },
+    {
+        "route": "PB3",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "E33098F43CF205B8",
+        "stop_name_tc": "中環龍和道"
+    },
+    {
+        "route": "PB3",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "232DC1B2BE92C86F",
+        "stop_name_tc": "灣仔海濱"
+    },
+    {
+        "route": "PB3",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "90C2A33012A6F44E",
+        "stop_name_tc": "香港維港凱悅尚萃酒店"
+    },
+    {
+        "route": "PB3",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "6",
+        "stop": "9397AF37FDBD2908",
+        "stop_name_tc": "北角官立小學"
+    },
+    {
+        "route": "PB3",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "7",
+        "stop": "788EE9A16DCF784E",
+        "stop_name_tc": "太古城(康怡廣埸)"
+    },
+    {
         "route": "PB4",
         "bound": "I",
         "service_type": "1",
@@ -281049,6 +281305,38 @@
     },
     {
         "route": "PB4",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "F493236404A4FABF",
+        "stop_name_tc": "元朗 形點"
+    },
+    {
+        "route": "PB4",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "0678C85600B1A019",
+        "stop_name_tc": "屯門站(V City)"
+    },
+    {
+        "route": "PB4",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "321060BAE1447BEE",
+        "stop_name_tc": "荃灣站"
+    },
+    {
+        "route": "PB4",
+        "bound": "I",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PB4",
         "bound": "O",
         "service_type": "1",
         "seq": "1",
@@ -281092,6 +281380,38 @@
         "bound": "O",
         "service_type": "1",
         "seq": "6",
+        "stop": "F493236404A4FABF",
+        "stop_name_tc": "元朗 形點"
+    },
+    {
+        "route": "PB4",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "F050648C108571ED",
+        "stop_name_tc": "香港故宮文化博物館"
+    },
+    {
+        "route": "PB4",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "321060BAE1447BEE",
+        "stop_name_tc": "荃灣站"
+    },
+    {
+        "route": "PB4",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "0678C85600B1A019",
+        "stop_name_tc": "屯門站(V City)"
+    },
+    {
+        "route": "PB4",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "4",
         "stop": "F493236404A4FABF",
         "stop_name_tc": "元朗 形點"
     },
