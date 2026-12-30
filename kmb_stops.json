@@ -24,14 +24,6 @@
         "long": "114.187167"
     },
     {
-        "stop": "00115688D89603F9",
-        "name_en": "THE FAMILY PLANNING ASSOCIATION OF HK",
-        "name_tc": "香港家庭計劃指導會",
-        "name_sc": "香港家庭计划指导会",
-        "lat": "22.445861",
-        "long": "114.022618"
-    },
-    {
         "stop": "0016BA6EDE99B8E3",
         "name_en": "CANAL ROAD EAST (HENNESSY ROAD)",
         "name_tc": "堅拿道東 (軒尼詩道)",
@@ -2617,9 +2609,9 @@
     },
     {
         "stop": "0D98A0E934584FD0",
-        "name_en": "THE FAMILY PLANNING ASSOCIATION OF HK",
-        "name_tc": "香港家庭計劃指導會",
-        "name_sc": "香港家庭计划指导会",
+        "name_en": "THE FAMILY PLANNING ASSOCIATION OF HONG KONG",
+        "name_tc": "元朗盲人安老院",
+        "name_sc": "元朗盲人安老院",
         "lat": "22.445861",
         "long": "114.022618"
     },
