@@ -91448,6 +91448,86 @@
         "stop_name_tc": "荃灣西站巴士總站(落客站)"
     },
     {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "1",
+        "stop": "711927A9FAEF1158",
+        "stop_name_tc": "寶盈花園"
+    },
+    {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "2",
+        "stop": "C9EA7B56F1197D16",
+        "stop_name_tc": "將軍澳站"
+    },
+    {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "3",
+        "stop": "A1C5849926BE3289",
+        "stop_name_tc": "將軍澳中心"
+    },
+    {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "4",
+        "stop": "D17DA49D5EFC6DD4",
+        "stop_name_tc": "葵芳廣場"
+    },
+    {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "5",
+        "stop": "ABA04608DBB7C351",
+        "stop_name_tc": "光輝圍"
+    },
+    {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "6",
+        "stop": "40A8EA2850B0979B",
+        "stop_name_tc": "葵涌健全街"
+    },
+    {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "7",
+        "stop": "B943DBEE65B0B18F",
+        "stop_name_tc": "大窩口轉車站-大窩口站"
+    },
+    {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "8",
+        "stop": "5AF593F7A11180E2",
+        "stop_name_tc": "荃灣眾安街"
+    },
+    {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "9",
+        "stop": "92A8281D80524F78",
+        "stop_name_tc": "荃灣大河道"
+    },
+    {
+        "route": "290E",
+        "bound": "O",
+        "service_type": "2",
+        "seq": "10",
+        "stop": "716D84D1B7EA256E",
+        "stop_name_tc": "荃灣西站巴士總站(落客站)"
+    },
+    {
         "route": "290X",
         "bound": "I",
         "service_type": "1",

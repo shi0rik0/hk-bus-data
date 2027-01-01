@@ -461,16 +461,6 @@
     },
     {
         "co": "CTB",
-        "route": "18R",
-        "orig_tc": "中環 (香港摩天輪)",
-        "orig_en": "Central (Hong Kong Observation Wheel)",
-        "dest_tc": "杏花邨",
-        "dest_en": "Heng Fa Chuen",
-        "orig_sc": "中环 (香港摩天轮)",
-        "dest_sc": "杏花邨"
-    },
-    {
-        "co": "CTB",
         "route": "18X",
         "orig_tc": "筲箕灣",
         "orig_en": "Shau Kei Wan",
@@ -881,16 +871,6 @@
     },
     {
         "co": "CTB",
-        "route": "38S",
-        "orig_tc": "置富花園",
-        "orig_en": "Chi Fu Fa Yuen",
-        "dest_tc": "銅鑼灣 (中央圖書館)",
-        "dest_en": "Causeway Bay (Central Library)",
-        "orig_sc": "置富花园",
-        "dest_sc": "铜锣湾 (中央图书馆)"
-    },
-    {
-        "co": "CTB",
         "route": "3A",
         "orig_tc": "中環 (天星碼頭)",
         "orig_en": "Central (Star Ferry)",
@@ -1006,16 +986,6 @@
         "dest_en": "Cyberport",
         "orig_sc": "柴湾(东)",
         "dest_sc": "数码港"
-    },
-    {
-        "co": "CTB",
-        "route": "4S",
-        "orig_tc": "中環 (交易廣場)",
-        "orig_en": "Central (Exchange Square)",
-        "dest_tc": "黃竹坑",
-        "dest_en": "Wong Chuk Hang",
-        "orig_sc": "中环 (交易广场)",
-        "dest_sc": "黄竹坑"
     },
     {
         "co": "CTB",
@@ -2679,16 +2649,6 @@
     },
     {
         "co": "CTB",
-        "route": "967N",
-        "orig_tc": "銅鑼灣 (摩頓台)",
-        "orig_en": "Causeway Bay (Moreton Terrace)",
-        "dest_tc": "天水圍 (天恩邨)",
-        "dest_en": "Tin Shui Wai (Tin Yan Estate)",
-        "orig_sc": "铜锣湾 (摩顿台)",
-        "dest_sc": "天水围 (天恩邨)"
-    },
-    {
-        "co": "CTB",
         "route": "967X",
         "orig_tc": "天水圍 (天恩邨)",
         "orig_en": "Tin Shui Wai (Tin Yan Estate)",
@@ -3136,16 +3096,6 @@
         "dest_en": "Siu Sai Wan (Island Resort)",
         "orig_sc": "皇岗口岸",
         "dest_sc": "小西湾 (蓝湾半岛)"
-    },
-    {
-        "co": "CTB",
-        "route": "B13S",
-        "orig_tc": "中環",
-        "orig_en": "Central",
-        "dest_tc": "皇崗口岸",
-        "dest_en": "Huanggang Port",
-        "orig_sc": "中环",
-        "dest_sc": "皇岗口岸"
     },
     {
         "co": "CTB",
@@ -3694,16 +3644,6 @@
         "dest_en": "Tiu Keng Leng (King Ling Road)",
         "orig_sc": "中环 (港澳码头)",
         "dest_sc": "调景岭 (景岭路)"
-    },
-    {
-        "co": "CTB",
-        "route": "N6X",
-        "orig_tc": "中環 (交易廣場)",
-        "orig_en": "Central (Exchange Square)",
-        "dest_tc": "赤柱市場",
-        "dest_en": "Stanley Market",
-        "orig_sc": "中环 (交易广场)",
-        "dest_sc": "赤柱市场"
     },
     {
         "co": "CTB",
