@@ -61597,14 +61597,14 @@
         "bound": "I",
         "service_type": "1",
         "seq": "16",
-        "stop": "EA01416B0BB7E485"
+        "stop": "CEB79A2C358161DF"
     },
     {
         "route": "271A",
         "bound": "I",
         "service_type": "1",
         "seq": "17",
-        "stop": "0920C5393C3560ED"
+        "stop": "EA01416B0BB7E485"
     },
     {
         "route": "271A",
@@ -149048,14 +149048,14 @@
         "bound": "I",
         "service_type": "1",
         "seq": "22",
-        "stop": "C1C555BBBEE152DD"
+        "stop": "D1476B95BBD127BA"
     },
     {
         "route": "72X",
         "bound": "I",
         "service_type": "1",
         "seq": "23",
-        "stop": "0920C5393C3560ED"
+        "stop": "C1C555BBBEE152DD"
     },
     {
         "route": "72X",
